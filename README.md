@@ -4,6 +4,15 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 
 ---
 
+## Changelog (v0.2)
+
+* **Fixed `F` (Move Right) triggering Melee / Kick Attack (`FistAttack`) and saved-keybind overrides:**
+  * In v0.1, `FistAttack` (`Key_Skill_14*`, `Key_KickAttack*`, `Key_FistAttack`, `Key_BlackWolf_Seal`), `Skill_4` (`w mouseL`), and `Skill_17` (`w mouseR`) in `ui/inputmap.xml` — as well as `Interaction1` (`InteractionX`), `Interaction2` (`InteractionA`), `GimmickLeft` (`GimmickInput_LT*`), `GimmickRight` (`GimmickInput_RT*`), and `GimmickOperation1` (`GimmickInput_X*`) in `ui/inputmap_common.xml` — still carried the `Name="OverrideKey"` (and `UseCustomization="True"`) attributes on their `<KeyboardMouse>` definitions.
+  * At runtime, Crimson Desert loads the player's saved keybindings / default preset (`miscellaneous/inputPresetA.save`) and overwrites any `<KeyboardMouse Name="OverrideKey" .../>` entry back to its vanilla key (`FistAttack = f`, `Interaction1 = e`, `Interaction2 = r`, `GimmickLeft = q`, `GimmickRight = e`, `GimmickOperation1 = r`), while non-customizable movement (`MoveRight = f`) kept `F`.
+  * **Fix in v0.2:** Removed `Name="OverrideKey"` (and `UseCustomization="True"` on `Key_Skill_14`) from those remapped `<KeyboardMouse>` elements in `ui/inputmap.xml` and `ui/inputmap_common.xml` so saved profiles/presets cannot overwrite the ESDF bindings (`W`, `A`, `Q`, `R`) at runtime.
+
+---
+
 ## Core Key Remapping Summary
 
 | Category / Function | Vanilla (WASD) | ESDF Mod | Notes |
@@ -39,14 +48,14 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 * **Dial & Book Controls (`Key_DialTurnL/Stop`, `Key_DialTurnR/Stop`, `Key_TurnPageForward`, `Key_BookClose`):** `A, D` → `S, F`
 
 #### Combat & Character Actions (`CharacterAction`)
-* **Fist Attack / Kick (`Key_Skill_14`, `Key_Skill_14_Start`, `Key_KickAttack*`, `Key_FistAttack`):** `F` → `W`
+* **Fist Attack / Kick (`Key_Skill_14`, `Key_Skill_14_Start`, `Key_KickAttack*`, `Key_FistAttack`):** `F` → `W` *(with `Name="OverrideKey"` and `UseCustomization="True"` removed so saved presets cannot revert `W` to `F`)*
 * **Wrestling / Grab Skills (`Key_Skill_4`, `Key_Skill_4_Start`, `Key_Skill_17`, `Key_Skill_17_Start`):**
-  * `F + MouseL` → `W + MouseL`
-  * `F + MouseR` → `W + MouseR`
-* **Black Wolf Seal (`Key_BlackWolf_Seal`) & Ledge Hang (`Key_HangOn`):** `F` → `W`
+  * `F + MouseL` → `W + MouseL` *(with `Name="OverrideKey"` removed)*
+  * `F + MouseR` → `W + MouseR` *(with `Name="OverrideKey"` removed)*
+* **Black Wolf Seal (`Key_BlackWolf_Seal`) & Ledge Hang (`Key_HangOn`):** `F` → `W` *(with `Name="OverrideKey"` removed on `Key_BlackWolf_Seal`)*
 * **Wall Hide / Cover (`Key_WallHide`):** `E` → `A`
 * **Super Jump (`Key_SuperJump`) & Remote Catch Swing (`Key_RemoteCatchSwing_KeyBoard`):** `R` → `Q`
-* **Ranged Aim / Climb Hold (`SubAttack`SubGroup: `Key_SubAttack*`, `Key_Climb_Hold*`, `Key_ATAG_Aim*`, `Key_JustGuard_SubAttack`):** Kept on `Q`
+* **Ranged Aim / Climb Hold (`SubAttack` SubGroup: `Key_SubAttack*`, `Key_Climb_Hold*`, `Key_ATAG_Aim*`, `Key_JustGuard_SubAttack`):** Kept on `Q`
 * **Cancel / Dismount / Climb Drop (`Cancel` SubGroup: `Key_Cancel*`, `Key_Climb_End`, `Key_Mabongpa_Cancel`, `Key_BlackWolf_Cancel`, `Key_Interaction*`, `Key_RideOnOff`):** Kept on `R` to prevent collision with `SubAttack` (`Q`) in the `Action` conflict check group and during climbing.
 
 #### Housing & Minigame Controls (`VHousing` & `CharacterAction`)
@@ -64,8 +73,8 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 ### 2. `ui/inputmap_common.xml` (1,007 modified lines)
 
 #### World Interactions & HUD (`KeyGuidePanel` & `QuickSlot`)
-* **Interaction 1 (`InteractionX` — Talk, Pick Up, Use):** `E` → `A`
-* **Interaction 2 (`InteractionA`):** `R` → `Q`
+* **Interaction 1 (`InteractionX` — Talk, Pick Up, Use):** `E` → `A` *(with `Name="OverrideKey"` removed)*
+* **Interaction 2 (`InteractionA`):** `R` → `Q` *(with `Name="OverrideKey"` removed)*
 * **Interaction 3 (`InteractionY`):** `T` (unchanged)
 * **Interaction 4 (`InteractionB`):** `G` (unchanged)
 * **Wait / Secondary HUD Prompts (`WaitY`, `UiCommonY2`, `InteractionB2`):** `F` → `W`
@@ -74,8 +83,8 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 
 #### Gimmicks, QTEs & Minigames (`GimmickInput`, `QTEPanel`, `ArmWrestlingInput`, `FishingInput`, `RodeoInput`, `RockPaperSci`, `MiniGameInput`, `CardMiniGamePanel*`, `MiniGamePanel3`, `RecitalPanel`)
 * **Directional / Stick / Rod / Note Lanes (`FishingRod`, `RodeoWresling`, `GimmickInput_DPad*`, `GimmickInput_LeftStick`, `QTEDPad*`, `NoteLane0..3`, `RecitalNoteLane0..3`):** `W, A, S, D` → `E, S, D, F` *(musical scale keys `RecitalC3..C4` and `FreeRecitalC..B` are preserved as piano layout)*
-* **Gimmick Previous / Next (`GimmickLeft` / `GimmickRight` — `GimmickInput_LT*`, `GimmickInput_RT*`, `GimmickInput_LTRT`):** `Q / E` → `W / R`
-* **Gimmick Operation 1 (`GimmickOperation1` — `GimmickInput_X*`):** `R` → `Q`
+* **Gimmick Previous / Next (`GimmickLeft` / `GimmickRight` — `GimmickInput_LT*`, `GimmickInput_RT*`, `GimmickInput_LTRT`):** `Q / E` → `W / R` *(with `Name="OverrideKey"` removed)*
+* **Gimmick Operation 1 (`GimmickOperation1` — `GimmickInput_X*`):** `R` → `Q` *(with `Name="OverrideKey"` removed)*
 * **QTE & Minigame Buttons:**
   * Primary Action (`ArmWrestlingIncreaseStrength`, `RockPaperSciAPress`, `MiniGameInput_A*`, `QTEPadADown`, `CardMiniGameButtonA*`, `MiniGameWithActionButtonA*`): `E` → `A`
   * Left / Right Bumpers & Triggers (`QTEPadLeftDown/RightDown`, `QTEPadRTDown/LTDown`, `CardMiniGamePressLB/ButtonRB`): `Q / E` (and `Q / W`) → `W / R`
