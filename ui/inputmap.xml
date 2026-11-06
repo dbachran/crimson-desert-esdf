@@ -1,4 +1,4 @@
-<Option BaseGroups="CameraMove CameraRotate CursorModeEnableAction CharacterAction DebugInput PlayerCameraFunction GimmickInput"/>
+﻿<Option BaseGroups="CameraMove CameraRotate CursorModeEnableAction CharacterAction DebugInput PlayerCameraFunction GimmickInput"/>
 
 <TouchScreenKeyCode>
 	<KeyCode Name="GameTouchScreen_Background2"/>
@@ -180,13 +180,13 @@
 	<Input Name="RemoteCatch_ControlPosition_Push"/>
 </>
 <SubGroup Name="FistAttack" UIName="주먹/발차기" UIDesc="주먹/발차기">
-	<Input Name="Key_Skill_14"/>
-	<Input Name="Key_Skill_14_Start"/>
-	<Input Name="Key_KickAttack_Start"/>
-	<Input Name="Key_KickAttack_PressStart"/>
-	<Input Name="Key_KickAttack"/>
-	<Input Name="Key_FistAttack"/>
-	<Input Name="Key_KickAttack_DownOnce"/>
+	<!-- <Input Name="Key_Skill_14"/> -->
+	<!-- <Input Name="Key_Skill_14_Start"/> -->
+	<!-- <Input Name="Key_KickAttack_Start"/> -->
+	<!-- <Input Name="Key_KickAttack_PressStart"/> -->
+	<!-- <Input Name="Key_KickAttack"/> -->
+	<!-- <Input Name="Key_FistAttack"/> -->
+	<!-- <Input Name="Key_KickAttack_DownOnce"/> -->
 
 	<Input Name="Key_BlackWolf_Seal"/>
 </>
@@ -1318,27 +1318,27 @@
 		<Input Name="Key_Skill_4">
 			<GamePad Name="OverridePadKey" Key="buttonY buttonB" Method="press"/>
 			<GamePad Name="OverridePadKey" Key="buttonY buttonB" Method="downonce"/>
-			<KeyboardMouse Key="w mouseL" Method="press"/>
-			<KeyboardMouse Key="w mouseL" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w mouseL" Method="press"/>
+			<KeyboardMouse Name="OverrideKey" Key="w mouseL" Method="downonce"/>
 		</>
 		<Input Name="Key_Skill_4_Start" EnableBlockTrigger="True" Consume="True" DoNotConsume="Key_Skill_4">
 			<GamePad Name="OverridePadKey" Key="buttonY buttonB" Method="press"/>
 			<GamePad Name="OverridePadKey" Key="buttonY buttonB" Method="downonce"/>
-			<KeyboardMouse Key="w mouseL" Method="press"/>
-			<KeyboardMouse Key="w mouseL" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w mouseL" Method="press"/>
+			<KeyboardMouse Name="OverrideKey" Key="w mouseL" Method="downonce"/>
 		</>
 	<!-- 잡아 메치기 -->
 		<Input Name="Key_Skill_17">
 			<GamePad Name="OverridePadKey" Key="buttonA buttonX" Method="press"/>
 			<GamePad Name="OverridePadKey" Key="buttonA buttonX" Method="downonce"/>
-			<KeyboardMouse Key="w mouseR" Method="press"/>
-			<KeyboardMouse Key="w mouseR" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w mouseR" Method="press"/>
+			<KeyboardMouse Name="OverrideKey" Key="w mouseR" Method="downonce"/>
 		</>
 		<Input Name="Key_Skill_17_Start" EnableBlockTrigger="True" Consume="True" DoNotConsume="Key_Skill_17">
 			<GamePad Name="OverridePadKey" Key="buttonA buttonX" Method="press"/>
 			<GamePad Name="OverridePadKey" Key="buttonA buttonX" Method="downonce"/>
-			<KeyboardMouse Key="w mouseR" Method="press"/>
-			<KeyboardMouse Key="w mouseR" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w mouseR" Method="press"/>
+			<KeyboardMouse Name="OverrideKey" Key="w mouseR" Method="downonce"/>
 		</>
 	<!-- 회피베기 -->
 		<Input Name="Key_Skill_6">
@@ -1491,36 +1491,36 @@
 		<Input Name="Key_Skill_14">
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="press"/>
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
-			<KeyboardMouse Key="w" Method="press"/>
-			<KeyboardMouse Key="w" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="press"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="downonce"/>
 		</>
 		<Input Name="Key_Skill_14_Start" EnableBlockTrigger="True">
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="press" Time="0.2"/>
-			<KeyboardMouse Key="w" Method="press" Time="0.2"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="press" Time="0.2"/>
 		</>
 		<Input Name="Key_KickAttack_Start" KeepTriggered="0.3">
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
-			<KeyboardMouse Key="w" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="downonce"/>
 		</>
 		<Input Name="Key_KickAttack_PressStart" EnableBlockTrigger="True">
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="press" Time="0.2"/>
-			<KeyboardMouse Key="w" Method="press" Time="0.2"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="press" Time="0.2"/>
 		</>
 		<Input Name="Key_KickAttack">
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="press"/>
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
-			<KeyboardMouse Key="w" Method="press"/>
-			<KeyboardMouse Key="w" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="press"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="downonce"/>
 		</>
 		<Input Name="Key_KickAttack_DownOnce" IgnoreGrantTime="True" Consume="MultiKeyOnly"
 			DoNotConsume="Key_Skill_14 Key_Skill_14_Start Key_FistAttack Key_KickAttack Key_KickAttack_Start Key_KickAttack_PressStart Key_BlackWolf_Seal Key_MiniGame_Y Key_Housing_PushInventory Key_Interaction Key_Interaction_Press Key_Interaction_DownOnce Key_Interaction_Drop Key_RideOnOff Key_WallHide Key_Struggle Key_HangOn Key_NorAttack">
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
-			<KeyboardMouse Key="w" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="downonce"/>
 		</>
 		<!-- 맨손 공격 -->
 		<Input Name="Key_FistAttack" KeepTriggered="0.3">
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="release" ReleaseTime="0.2"/>
-			<KeyboardMouse Key="w" Method="release" ReleaseTime="0.2"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="release" ReleaseTime="0.2"/>
 		</>
 	<!-- 지정타 -->
 		<Input Name="Key_Skill_16_Start" KeepTriggered="0.3">
@@ -1732,7 +1732,7 @@
 	<!-- 봉인술 -->
 		<Input Name="Key_BlackWolf_Seal">
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
-			<KeyboardMouse Key="w" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="downonce"/>
 		</>
 	<!-- 취소하기 -->
 		<Input Name="Key_BlackWolf_Cancel" KeepTriggered="0.1" ConsumeOnUse="True">

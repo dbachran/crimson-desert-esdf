@@ -1,15 +1,21 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.2 for Game Version 2.04.08)
+# Crimson Desert — ESDF Keybinding Mod (v0.3 for Game Version 2.04.08)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
 ---
 
-## Changelog (v0.2)
+## Changelog
 
-* **Fixed `F` (Move Right) triggering Melee / Kick Attack (`FistAttack`) and saved-keybind overrides:**
-  * In v0.1, `FistAttack` (`Key_Skill_14*`, `Key_KickAttack*`, `Key_FistAttack`, `Key_BlackWolf_Seal`), `Skill_4` (`w mouseL`), and `Skill_17` (`w mouseR`) in `ui/inputmap.xml` — as well as `Interaction1` (`InteractionX`), `Interaction2` (`InteractionA`), `GimmickLeft` (`GimmickInput_LT*`), `GimmickRight` (`GimmickInput_RT*`), and `GimmickOperation1` (`GimmickInput_X*`) in `ui/inputmap_common.xml` — still carried the `Name="OverrideKey"` (and `UseCustomization="True"`) attributes on their `<KeyboardMouse>` definitions.
-  * At runtime, Crimson Desert loads the player's saved keybindings / default preset (`miscellaneous/inputPresetA.save`) and overwrites any `<KeyboardMouse Name="OverrideKey" .../>` entry back to its vanilla key (`FistAttack = f`, `Interaction1 = e`, `Interaction2 = r`, `GimmickLeft = q`, `GimmickRight = e`, `GimmickOperation1 = r`), while non-customizable movement (`MoveRight = f`) kept `F`.
-  * **Fix in v0.2:** Removed `Name="OverrideKey"` (and `UseCustomization="True"` on `Key_Skill_14`) from those remapped `<KeyboardMouse>` elements in `ui/inputmap.xml` and `ui/inputmap_common.xml` so saved profiles/presets cannot overwrite the ESDF bindings (`W`, `A`, `Q`, `R`) at runtime.
+### v0.3
+* **Fixed `CursorModeOffKeyList` / initial movement failure introduced in v0.2:**
+  * Restored the required 3-byte UTF-8 BOM (`\xef\xbb\xbf`) and CRLF (`\r\n`) line endings on both `ui/inputmap.xml` and `ui/inputmap_common.xml`.
+  * Restored `Name="OverrideKey"` on all `<KeyboardMouse>` elements inside `<Input>` blocks referenced by `<SubGroup>` (such as `Interaction1`, `Interaction2`, `GimmickLeft`, `GimmickRight`, `GimmickOperation1`, `FistAttack`, `Skill_4`, and `Skill_17`). Removing `Name="OverrideKey"` from inputs that remained inside `<SubGroup>` caused `<SubGroup>` initialization to fail when loading the XML files.
+* **Properly decoupled `FistAttack` (Melee / Kick) from `F` (Move Right) without breaking `<SubGroup>` validation:**
+  * Inside `<SubGroup Name="FistAttack">` (`ui/inputmap.xml`), commented out `Key_Skill_14`, `Key_Skill_14_Start`, `Key_KickAttack_Start`, `Key_KickAttack_PressStart`, `Key_KickAttack`, `Key_FistAttack`, and `Key_KickAttack_DownOnce` (matching Pearl Abyss's own pattern in `<SubGroupForPad Name="Cancel">` and `<SubGroupForPad Name="Skill_10">`), while keeping `<Input Name="Key_BlackWolf_Seal"/>` in `<SubGroup Name="FistAttack">` so the subgroup remains valid and non-empty.
+  * Removed `UseCustomization="True"` from `<Input Name="Key_Skill_14">` while keeping `Name="OverrideKey" Key="w"` on all melee/kick inputs, preventing saved presets (`miscellaneous/inputPresetA.save`) from overwriting `W` back to `F`.
+
+### v0.2
+* Attempted to prevent `FistAttack` from being overwritten back to `F` by removing `Name="OverrideKey"` directly from `<Input>` elements inside `<SubGroup>`s (superseded by v0.3).
 
 ---
 
@@ -48,11 +54,11 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 * **Dial & Book Controls (`Key_DialTurnL/Stop`, `Key_DialTurnR/Stop`, `Key_TurnPageForward`, `Key_BookClose`):** `A, D` → `S, F`
 
 #### Combat & Character Actions (`CharacterAction`)
-* **Fist Attack / Kick (`Key_Skill_14`, `Key_Skill_14_Start`, `Key_KickAttack*`, `Key_FistAttack`):** `F` → `W` *(with `Name="OverrideKey"` and `UseCustomization="True"` removed so saved presets cannot revert `W` to `F`)*
+* **Fist Attack / Kick (`Key_Skill_14`, `Key_Skill_14_Start`, `Key_KickAttack*`, `Key_FistAttack`):** `F` → `W` *(decoupled from `<SubGroup Name="FistAttack">` and `UseCustomization="True"` removed so saved presets cannot revert `W` to `F`)*
 * **Wrestling / Grab Skills (`Key_Skill_4`, `Key_Skill_4_Start`, `Key_Skill_17`, `Key_Skill_17_Start`):**
-  * `F + MouseL` → `W + MouseL` *(with `Name="OverrideKey"` removed)*
-  * `F + MouseR` → `W + MouseR` *(with `Name="OverrideKey"` removed)*
-* **Black Wolf Seal (`Key_BlackWolf_Seal`) & Ledge Hang (`Key_HangOn`):** `F` → `W` *(with `Name="OverrideKey"` removed on `Key_BlackWolf_Seal`)*
+  * `F + MouseL` → `W + MouseL`
+  * `F + MouseR` → `W + MouseR`
+* **Black Wolf Seal (`Key_BlackWolf_Seal`) & Ledge Hang (`Key_HangOn`):** `F` → `W`
 * **Wall Hide / Cover (`Key_WallHide`):** `E` → `A`
 * **Super Jump (`Key_SuperJump`) & Remote Catch Swing (`Key_RemoteCatchSwing_KeyBoard`):** `R` → `Q`
 * **Ranged Aim / Climb Hold (`SubAttack` SubGroup: `Key_SubAttack*`, `Key_Climb_Hold*`, `Key_ATAG_Aim*`, `Key_JustGuard_SubAttack`):** Kept on `Q`
@@ -73,8 +79,8 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 ### 2. `ui/inputmap_common.xml` (1,007 modified lines)
 
 #### World Interactions & HUD (`KeyGuidePanel` & `QuickSlot`)
-* **Interaction 1 (`InteractionX` — Talk, Pick Up, Use):** `E` → `A` *(with `Name="OverrideKey"` removed)*
-* **Interaction 2 (`InteractionA`):** `R` → `Q` *(with `Name="OverrideKey"` removed)*
+* **Interaction 1 (`InteractionX` — Talk, Pick Up, Use):** `E` → `A`
+* **Interaction 2 (`InteractionA`):** `R` → `Q`
 * **Interaction 3 (`InteractionY`):** `T` (unchanged)
 * **Interaction 4 (`InteractionB`):** `G` (unchanged)
 * **Wait / Secondary HUD Prompts (`WaitY`, `UiCommonY2`, `InteractionB2`):** `F` → `W`
@@ -83,8 +89,8 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 
 #### Gimmicks, QTEs & Minigames (`GimmickInput`, `QTEPanel`, `ArmWrestlingInput`, `FishingInput`, `RodeoInput`, `RockPaperSci`, `MiniGameInput`, `CardMiniGamePanel*`, `MiniGamePanel3`, `RecitalPanel`)
 * **Directional / Stick / Rod / Note Lanes (`FishingRod`, `RodeoWresling`, `GimmickInput_DPad*`, `GimmickInput_LeftStick`, `QTEDPad*`, `NoteLane0..3`, `RecitalNoteLane0..3`):** `W, A, S, D` → `E, S, D, F` *(musical scale keys `RecitalC3..C4` and `FreeRecitalC..B` are preserved as piano layout)*
-* **Gimmick Previous / Next (`GimmickLeft` / `GimmickRight` — `GimmickInput_LT*`, `GimmickInput_RT*`, `GimmickInput_LTRT`):** `Q / E` → `W / R` *(with `Name="OverrideKey"` removed)*
-* **Gimmick Operation 1 (`GimmickOperation1` — `GimmickInput_X*`):** `R` → `Q` *(with `Name="OverrideKey"` removed)*
+* **Gimmick Previous / Next (`GimmickLeft` / `GimmickRight` — `GimmickInput_LT*`, `GimmickInput_RT*`, `GimmickInput_LTRT`):** `Q / E` → `W / R`
+* **Gimmick Operation 1 (`GimmickOperation1` — `GimmickInput_X*`):** `R` → `Q`
 * **QTE & Minigame Buttons:**
   * Primary Action (`ArmWrestlingIncreaseStrength`, `RockPaperSciAPress`, `MiniGameInput_A*`, `QTEPadADown`, `CardMiniGameButtonA*`, `MiniGameWithActionButtonA*`): `E` → `A`
   * Left / Right Bumpers & Triggers (`QTEPadLeftDown/RightDown`, `QTEPadRTDown/LTDown`, `CardMiniGamePressLB/ButtonRB`): `Q / E` (and `Q / W`) → `W / R`

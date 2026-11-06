@@ -1,4 +1,4 @@
-<GroupLayer>
+﻿<GroupLayer>
 	<Debug/>
 	<AllBlock/>
 	<UIKeyboardInput/>
@@ -573,11 +573,11 @@
 	</>
 	<Input Name="GimmickInput_XDownOnce" Consume="True" DoNotConsume="GimmickInput_XRelease">
 		<GamePad Name="OverridePadKey" Key="buttonX" Method="downonce"/>
-		<KeyboardMouse Key="q" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey" Key="q" Method="downonce"/>
 	</>
 	<Input Name="GimmickInput_XRelease">
 		<GamePad Name="OverridePadKey" Key="buttonX" Method="release"/>
-		<KeyboardMouse Key="q" Method="release"/>
+		<KeyboardMouse Name="OverrideKey" Key="q" Method="release"/>
 	</>
 	<Input Name="GimmickInput_LBDownOnce" Consume="True" DoNotConsume="GimmickInput_LBRelease GimmickInput_LaunchDownOnce GimmickInput_LaunchRelease">
 		<GamePad Key="buttonLB" Method="downonce"/>
@@ -671,19 +671,19 @@
 
 	<Input Name="GimmickInput_LTDownOnce" Consume="True" DoNotConsume="GimmickInput_LTRelease GimmickInput_AimingDownOnce GimmickInput_AimingRelease">
 		<GamePad Name="OverridePadKey" Key="buttonLT" Method="downonce"/>
-		<KeyboardMouse Key="w" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey" Key="w" Method="downonce"/>
 	</>
 	<Input Name="GimmickInput_LTRelease">
 		<GamePad Name="OverridePadKey" Key="buttonLT" Method="release"/>
-		<KeyboardMouse Key="w" Method="release"/>
+		<KeyboardMouse Name="OverrideKey" Key="w" Method="release"/>
 	</>
 	<Input Name="GimmickInput_RTDownOnce" Consume="True" DoNotConsume="GimmickInput_RTRelease GimmickInput_LaunchDownOnce GimmickInput_LaunchRelease">
 		<GamePad Name="OverridePadKey" Key="buttonRT" Method="downonce"/>
-		<KeyboardMouse Key="r" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey" Key="r" Method="downonce"/>
 	</>
 	<Input Name="GimmickInput_RTRelease">
 		<GamePad Name="OverridePadKey" Key="buttonRT" Method="release"/>
-		<KeyboardMouse Key="r" Method="release"/>
+		<KeyboardMouse Name="OverrideKey" Key="r" Method="release"/>
 	</>
 
 	<Input Name="GimmickInput_AimingDownOnce">
@@ -3928,9 +3928,9 @@
 		<GamePad Name="OverridePadKey" Key="buttonX" Method="downonce"/>
 		<GamePad Name="OverridePadKey" Key="buttonX" Method="press"/>
 		<GamePad Name="OverridePadKey" Key="buttonX" Method="release"/>
-		<KeyboardMouse Key="a" Method="downonce"/>
-		<KeyboardMouse Key="a" Method="press"/>
-		<KeyboardMouse Key="a" Method="release"/>
+		<KeyboardMouse Name="OverrideKey" Key="a" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey" Key="a" Method="press"/>
+		<KeyboardMouse Name="OverrideKey" Key="a" Method="release"/>
 	</>
 	<Input Name="InteractionY" Consume="True">
 		<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
@@ -3944,9 +3944,9 @@
 		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
 		<GamePad Name="OverridePadKey" Key="buttonA" Method="press"/>
 		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
-		<KeyboardMouse Key="q" Method="downonce"/>
-		<KeyboardMouse Key="q" Method="press"/>
-		<KeyboardMouse Key="q" Method="release"/>
+		<KeyboardMouse Name="OverrideKey" Key="q" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey" Key="q" Method="press"/>
+		<KeyboardMouse Name="OverrideKey" Key="q" Method="release"/>
 	</>
 	<Input Name="InteractionB" Consume="True">
 		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
