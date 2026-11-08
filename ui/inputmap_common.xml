@@ -461,10 +461,12 @@
 	<Input Name="MilkingCowLTDownOnce">
 		<GamePad Key="buttonLT" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="z" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="y" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
 	</>
 	<Input Name="MilkingCowLTRelease">
 		<GamePad Key="buttonLT" Method="release" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="z" Method="release" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="y" Method="release" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
 	</>
 	<Input Name="MilkingCowRTDownOnce">
 		<GamePad Key="buttonRT" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
@@ -725,11 +727,13 @@
 		<GamePad Key="buttonLB" Method="downonce"/>
 		<KeyboardMouse Key="mouseL" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 	</>
 	<Input Name="GimmickInput_PinballLeftRelease">
 		<GamePad Key="buttonLB" Method="release"/>
 		<KeyboardMouse Key="mouseL" Method="release"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="GimmickInput_PinballRightDownOnce" IgnoreGrantTime="True" Consume="True" DoNotConsume="GimmickInput_PinballRightRelease">
 		<GamePad Key="buttonRB" Method="downonce"/>
@@ -774,8 +778,10 @@
 		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="c" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="z" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="y" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="c" Method="release" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="z" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="y" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 	</>
 	<Input Name="InstallToggleSnapping">
 		<KeyboardMouse Key="w" Method="downonce"/>
@@ -1135,7 +1141,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="UiRegist">
 		<GamePad Key="buttonY" Method="downonce"/>
@@ -1444,7 +1452,9 @@
 		<GamePad Key="buttonLS" Method="downonce"/>
 		<GamePad Key="buttonLS" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="LookItem">
 		<GamePad Key="buttonY" Method="downonce"/>
@@ -1547,8 +1557,10 @@
 	<Input Name="MenuMoveLeft">
 		<GamePad Key="buttonLB" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<GamePad Key="buttonLB" Method="repeat"/>
 		<KeyboardMouse Key="z" Method="repeat"/>
+		<KeyboardMouse Key="y" Method="repeat"/>
 	</>
 	<Input Name="MenuMoveRight">
 		<GamePad Key="buttonRB" Method="downonce"/>
@@ -2073,7 +2085,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="TradeDownOnceMoveItemAxis" >
 		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
@@ -2186,7 +2200,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="UiMenuMoveNext3">
 		<GamePad Key="buttonRT" Method="downonce"/>
@@ -2198,7 +2214,9 @@
 		<GamePad Key="padL" Method="downonce"/>
 		<GamePad Key="padL" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="UiMenuMoveNextDpad">
 		<GamePad Key="padR" Method="downonce"/>
@@ -2428,7 +2446,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 
 	<Input Name="SubMenuMoveRight2">
@@ -3038,7 +3058,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="MiniGameGuideNextPage">
 		<GamePad Key="buttonRT" Method="downonce"/>
@@ -3300,7 +3322,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="ModalItemDetailSelectNext">
 		<GamePad Key="buttonRT" Method="downonce"/>
@@ -3535,8 +3559,10 @@
 	<Input Name="QuickSlotLeft2">
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="press" Time="0.5"/>
 		<KeyboardMouse Key="z" Method="press" Time="0.5"/>
+		<KeyboardMouse Key="y" Method="press" Time="0.5"/>
 	</>
 	<Input Name="QuickSlotRight2">
 		<GamePad Key="buttonRT" Method="downonce"/>
@@ -3664,6 +3690,7 @@
 	<Input Name="QTEPadLBDown">
 		<GamePad Key="buttonLB" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 	</>
 	<Input Name="QTEPadRBDown">
 		<GamePad Key="buttonRB" Method="downonce"/>
@@ -4321,7 +4348,9 @@
 		<GamePad Key="buttonLB" Method="downonce"/>
 		<GamePad Key="buttonLB" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="MenuMoveRight3">
 		<GamePad Key="buttonRB" Method="downonce"/>
@@ -4418,7 +4447,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="UiMenuMoveNext2">
 		<GamePad Key="buttonRT" Method="downonce"/>
@@ -4737,7 +4768,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 
 	<Input Name="OperationFilterTabbarRight" Consume="True">
@@ -5064,7 +5097,9 @@
 	</>
 	<Input Name="BarberToggleShowOnlyFocusCustomizing">
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 		<GamePad Key="start" Method="downonce"/>
 		<GamePad Key="start" Method="release"/>
 	</>
@@ -5286,6 +5321,7 @@
 	</>
 	<Input Name="FactionResearchRewardRightStick">
 		<KeyboardMouse Key="z" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
+		<KeyboardMouse Key="y" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
 		<KeyboardMouse Key="c" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
 		<GamePad Key="rightstick" Method="analog"/>
 	</>	
@@ -5419,7 +5455,9 @@
 		<GamePad Key="buttonLB" Method="downonce"/>
 		<GamePad Key="buttonLB" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="EnchantChangeNextInventory">
 		<GamePad Key="buttonRB" Method="downonce"/>
@@ -5619,7 +5657,9 @@
 		<GamePad Key="buttonLB" Method="downonce"/>
 		<GamePad Key="buttonLB" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="HousingCategoryNext">
 		<GamePad Key="buttonRB" Method="downonce"/>
@@ -5928,8 +5968,10 @@
 		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="c" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="z" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="y" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="c" Method="release" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="z" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="y" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 	</>
 	<Input Name="InstallToggleSnapping2">
 		<KeyboardMouse Key="w" Method="downonce"/>
@@ -5965,7 +6007,9 @@
 		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="z" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="y" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 		<KeyboardMouse Key="z" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="y" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
 	</>
 </InputGroup>
 
@@ -6133,8 +6177,11 @@
 		<GamePad Key="padL" Method="downonce"/>
 		<GamePad Key="padL" Method="release"/>
 		<KeyboardMouse Key="z" Method="press"/>
+		<KeyboardMouse Key="y" Method="press"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="CardCombinationPress3">
 		<GamePad Key="padU" Method="press"/>
@@ -6292,8 +6339,11 @@
 		<GamePad Key="padL" Method="downonce"/>
 		<GamePad Key="padL" Method="release"/>
 		<KeyboardMouse Key="z" Method="press"/>
+		<KeyboardMouse Key="y" Method="press"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 	<Input Name="MiniGameCombinationPress2">
 		<GamePad Key="padU" Method="press"/>
@@ -6522,6 +6572,7 @@
 		<KeyboardMouse Key="q" Method="press"/>
 		<KeyboardMouse Key="e" Method="press"/>
 		<KeyboardMouse Key="z" Method="press"/>
+		<KeyboardMouse Key="y" Method="press"/>
 		<KeyboardMouse Key="x" Method="press"/>
 		<KeyboardMouse Key="c" Method="press"/>
 		<KeyboardMouse Key="r" Method="press"/>
@@ -6945,7 +6996,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 
 	<Input Name="SubMenuMoveRight6" Consume="True">
@@ -6959,7 +7012,9 @@
 		<GamePad Key="buttonLB" Method="downonce"/>
 		<GamePad Key="buttonLB" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 
 	<Input Name="SubMenuMoveRight7" Consume="True">
@@ -7179,7 +7234,9 @@
 		<GamePad Key="buttonLT" Method="downonce"/>
 		<GamePad Key="buttonLT" Method="release"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="release"/>
+		<KeyboardMouse Key="y" Method="release"/>
 	</>
 
 	<Input Name="SubMenuMoveRight8" Consume="True">
@@ -7241,7 +7298,9 @@
 		<GamePad Key="buttonLB" Method="downonce"/>
 		<GamePad Key="buttonLB" Method="press" Time="0.5"/>
 		<KeyboardMouse Key="z" Method="downonce"/>
+		<KeyboardMouse Key="y" Method="downonce"/>
 		<KeyboardMouse Key="z" Method="press" Time="0.5"/>
+		<KeyboardMouse Key="y" Method="press" Time="0.5"/>
 	</>
 	<Input Name="PhotoModeSelectNext">
 		<GamePad Key="buttonRB" Method="downonce"/>

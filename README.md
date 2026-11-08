@@ -1,10 +1,15 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.4 for Game Version 2.04.08)
+# Crimson Desert — ESDF Keybinding Mod (v0.5 for Game Version 2.04.08)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
 ---
 
 ## Changelog
+
+### v0.5
+* **Added QWERTZ `Y + C` support alongside `Z + C` for category / tab switching and UI actions:**
+  * On German (QWERTZ) keyboards, the physical bottom-left key next to `X` and `C` is `Y` (which Crimson Desert's HUD also displays as `Y` + `C` for category switching, e.g., in Cooking / Store / Menu tabbars via `MenuAndStoreTabbar`, `UIMenuPanel`, `UiInputGroup`, etc.), whereas the input map only listened for `Key="z"`.
+  * Added `<KeyboardMouse Key="y" .../>` alongside `<KeyboardMouse Key="z" .../>` across all 30 category/tab/menu/minigame `<Input>` blocks in `ui/inputmap_common.xml` (59 entries, including `SubMenuMoveLeft8`, `SubMenuMoveLeft2`, `SubMenuMoveLeft6/7`, `UiMenuMovePrev*`, `MenuMoveLeft*`, `HousingCategoryPrev`, `EnchantChangePrevInventory`, `TradeManagementMovePrevInventory`, `OperationFilterTabbarLeft`, `SelectIngredient`, `PhotoModeSelectPrev`, `QuickSlotLeft2`, `InstallActorRotate*`, `CursorModeOffKeyList`, etc.) as well as `Key_LeftStick` and `LeftStickDownOnce` in `ui/inputmap.xml` (2 entries), so **both `Y + C` and `Z + C`** work seamlessly.
 
 ### v0.4
 * **Fixed Shopkeeper / Secondary World Interaction (`Interaction2` / `InteractionA`) conflicting with `SubAttack` / Force Push on `Q`:**
@@ -37,6 +42,7 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 | **Secondary Action (Combat & World)** | `F` | **`W`** | Kick / Fist Attack, Grab combos (`W + LMB/RMB`), Hang On, Black Wolf Seal |
 | **Secondary Action (Menus & Housing)** | `F` | **`A`** / **`W`** | `A` for Use Item (`UseItem*`) and in menus where `W/R` is used for tabs/rotation; `W` elsewhere |
 | **Paired Left / Right Controls** | `Q` / `E` | **`W` / `R`** | Menu sub-tabs, World Map zoom in/out, Housing rotate/room switch, Gimmick LT/RT, Photo Mode FOV |
+| **Category / Tab Switching (QWERTZ & QWERTY)** | `Z` / `C` | **`Y` / `C`** & **`Z` / `C`** | Added `Y` alongside `Z` so QWERTZ users can use `Y + C` (matching HUD prompts) as well as `Z + C` |
 | **Tertiary Menu & Gimmick Actions** | `R` | **`Q`** | Gimmick X, World Map teleport/pin, Craft/Register/Preview, Photo capture |
 | **Ranged Aim / Climb Hold (`SubAttack`)** | `Q` | **`Q`** | Kept on `Q` to avoid conflict with `W` (Kick/Fist Attack) |
 | **Cancel / Dismount / Climb Drop (`Cancel`)** | `R` | **`R`** | Kept on `R` in `inputmap.xml` so it does not conflict with `Q` (`SubAttack` / `Key_Climb_Hold`) |
