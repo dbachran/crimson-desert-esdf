@@ -3944,9 +3944,9 @@
 		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
 		<GamePad Name="OverridePadKey" Key="buttonA" Method="press"/>
 		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
-		<KeyboardMouse Name="OverrideKey" Key="q" Method="downonce"/>
-		<KeyboardMouse Name="OverrideKey" Key="q" Method="press"/>
-		<KeyboardMouse Name="OverrideKey" Key="q" Method="release"/>
+		<KeyboardMouse Name="OverrideKey" Key="r" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey" Key="r" Method="press"/>
+		<KeyboardMouse Name="OverrideKey" Key="r" Method="release"/>
 	</>
 	<Input Name="InteractionB" Consume="True">
 		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>

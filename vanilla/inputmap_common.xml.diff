@@ -1,5 +1,5 @@
 --- inputmap_common.xml	2026-11-06 22:11:20.909578909 +0100
-+++ ../../crimson-desert-esdf-0.3-2.04.08/ui/inputmap_common.xml	2026-11-06 23:14:37.991785636 +0100
++++ ../ui/inputmap_common.xml	2026-11-08 20:12:20.911214611 +0100
 @@ -349,10 +349,10 @@
  	</>
  	<Input Name="MoveAnalog_ForGameAdvice">
@@ -2063,19 +2063,6 @@
  	</>
  	<Input Name="InteractionY" Consume="True">
  		<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
-@@ -3944,9 +3944,9 @@
- 		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
- 		<GamePad Name="OverridePadKey" Key="buttonA" Method="press"/>
- 		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
--		<KeyboardMouse Name="OverrideKey" Key="r" Method="downonce"/>
--		<KeyboardMouse Name="OverrideKey" Key="r" Method="press"/>
--		<KeyboardMouse Name="OverrideKey" Key="r" Method="release"/>
-+		<KeyboardMouse Name="OverrideKey" Key="q" Method="downonce"/>
-+		<KeyboardMouse Name="OverrideKey" Key="q" Method="press"/>
-+		<KeyboardMouse Name="OverrideKey" Key="q" Method="release"/>
- 	</>
- 	<Input Name="InteractionB" Consume="True">
- 		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
 @@ -4031,8 +4031,8 @@
  	<Input Name="WaitY" Consume="True">
  		<GamePad Key="buttonY" Method="downonce"/>

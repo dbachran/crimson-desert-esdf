@@ -1,10 +1,15 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.3 for Game Version 2.04.08)
+# Crimson Desert — ESDF Keybinding Mod (v0.4 for Game Version 2.04.08)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
 ---
 
 ## Changelog
+
+### v0.4
+* **Fixed Shopkeeper / Secondary World Interaction (`Interaction2` / `InteractionA`) conflicting with `SubAttack` / Force Push on `Q`:**
+  * Reverted `<Input Name="InteractionA">` (`<SubGroup Name="Interaction2">` inside `<InputGroup Name="KeyGuidePanel" LayerName="UIHud_4">` in `ui/inputmap_common.xml`) from `Key="q"` back to its vanilla key **`Key="r"`**.
+  * This prevents pressing `Q` at an NPC/shopkeeper from simultaneously triggering `SubAttack` / Force Push (`Key="q"` in `ui/inputmap.xml`), while keeping `Interaction2` on `R` alongside `Cancel` / `Dismount` (just as in vanilla).
 
 ### v0.3
 * **Fixed `CursorModeOffKeyList` / initial movement failure introduced in v0.2:**
@@ -28,10 +33,11 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 | **Move Backward / Down** | `S` | **`D`** | Character movement, camera, menus, minigames, D-Pad Down |
 | **Move Right** | `D` | **`F`** | Character movement, camera, menus, minigames, D-Pad Right |
 | **Primary Interaction / Confirm** | `E` | **`A`** | Talk, pick up, use, wall cover, UI select/equip, minigame/QTE confirm |
+| **Secondary World Interaction (`Interaction2`)** | `R` | **`R`** | Shopkeeper / secondary NPC interaction (`InteractionA`), kept on `R` to avoid conflict with `Q` (`SubAttack` / Force Push) |
 | **Secondary Action (Combat & World)** | `F` | **`W`** | Kick / Fist Attack, Grab combos (`W + LMB/RMB`), Hang On, Black Wolf Seal |
 | **Secondary Action (Menus & Housing)** | `F` | **`A`** / **`W`** | `A` for Use Item (`UseItem*`) and in menus where `W/R` is used for tabs/rotation; `W` elsewhere |
 | **Paired Left / Right Controls** | `Q` / `E` | **`W` / `R`** | Menu sub-tabs, World Map zoom in/out, Housing rotate/room switch, Gimmick LT/RT, Photo Mode FOV |
-| **Secondary World Interaction & Menu Actions** | `R` | **`Q`** | Interaction 2 (`InteractionA`), Gimmick X, World Map teleport/pin, Craft/Register/Preview, Photo capture |
+| **Tertiary Menu & Gimmick Actions** | `R` | **`Q`** | Gimmick X, World Map teleport/pin, Craft/Register/Preview, Photo capture |
 | **Ranged Aim / Climb Hold (`SubAttack`)** | `Q` | **`Q`** | Kept on `Q` to avoid conflict with `W` (Kick/Fist Attack) |
 | **Cancel / Dismount / Climb Drop (`Cancel`)** | `R` | **`R`** | Kept on `R` in `inputmap.xml` so it does not conflict with `Q` (`SubAttack` / `Key_Climb_Hold`) |
 
@@ -76,11 +82,11 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 
 ---
 
-### 2. `ui/inputmap_common.xml` (1,007 modified lines)
+### 2. `ui/inputmap_common.xml` (1,004 modified lines)
 
 #### World Interactions & HUD (`KeyGuidePanel` & `QuickSlot`)
 * **Interaction 1 (`InteractionX` — Talk, Pick Up, Use):** `E` → `A`
-* **Interaction 2 (`InteractionA`):** `R` → `Q`
+* **Interaction 2 (`InteractionA` — Shopkeeper / Secondary Interaction):** `R` (unchanged, kept on `R` to avoid conflict with `SubAttack` / Force Push on `Q`)
 * **Interaction 3 (`InteractionY`):** `T` (unchanged)
 * **Interaction 4 (`InteractionB`):** `G` (unchanged)
 * **Wait / Secondary HUD Prompts (`WaitY`, `UiCommonY2`, `InteractionB2`):** `F` → `W`

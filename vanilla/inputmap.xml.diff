@@ -1,5 +1,5 @@
 --- inputmap.xml	2026-11-06 22:11:20.909122221 +0100
-+++ ../../crimson-desert-esdf-0.3-2.04.08/ui/inputmap.xml	2026-11-06 23:14:37.992287926 +0100
++++ ../ui/inputmap.xml	2026-11-06 23:14:37.992287926 +0100
 @@ -16,8 +16,8 @@
  	<KeyboardMouse Key="num* num/ num- num+ num."/>
  	<KeyboardMouse Key="insert home pageup delete end pagedown"/>
