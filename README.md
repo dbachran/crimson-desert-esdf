@@ -1,10 +1,15 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.5 for Game Version 2.05.00)
+# Crimson Desert — ESDF Keybinding Mod (v0.6 for Game Version 2.05.00)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
 ---
 
 ## Changelog
+
+### v0.6 (Game Version 2.05.00)
+* **Replaced `Z` directly with `Y` (instead of `Z + Y` dual binding) for QWERTZ category / tab switching:**
+  * Having both `<KeyboardMouse Key="z" .../>` and `<KeyboardMouse Key="y" .../>` bound simultaneously in v0.5 caused the in-game UI to display `Y/Z` in key prompts, shifting the HUD/menu layout.
+  * Removed the duplicate `Key="z"` entries across all 30 category/tab/menu/minigame `<Input>` blocks in `ui/inputmap_common.xml` (59 entries) and `ui/inputmap.xml` (`Key_LeftStick` and `LeftStickDownOnce`, 2 entries), keeping only `Key="y"` (`Y + C`) for clean single-key UI prompts on German (QWERTZ) keyboards.
 
 ### v0.5 (Game Version 2.05.00)
 * **Updated for Game Version `2.05.00`:**
@@ -45,7 +50,7 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 | **Secondary Action (Combat & World)** | `F` | **`W`** | Kick / Fist Attack, Grab combos (`W + LMB/RMB`), Hang On, Black Wolf Seal |
 | **Secondary Action (Menus & Housing)** | `F` | **`A`** / **`W`** | `A` for Use Item (`UseItem*`) and in menus where `W/R` is used for tabs/rotation; `W` elsewhere |
 | **Paired Left / Right Controls** | `Q` / `E` | **`W` / `R`** | Menu sub-tabs, World Map zoom in/out, Housing rotate/room switch, Gimmick LT/RT, Photo Mode FOV |
-| **Category / Tab Switching (QWERTZ & QWERTY)** | `Z` / `C` | **`Y` / `C`** & **`Z` / `C`** | Added `Y` alongside `Z` so QWERTZ users can use `Y + C` (matching HUD prompts) as well as `Z + C` |
+| **Category / Tab Switching (QWERTZ)** | `Z` / `C` | **`Y` / `C`** | Replaced `Z` with `Y` so QWERTZ users can use `Y + C` without `Y/Z` dual prompts shifting the UI layout |
 | **Tertiary Menu & Gimmick Actions** | `R` | **`Q`** | Gimmick X, World Map teleport/pin, Craft/Register/Preview, Photo capture |
 | **Ranged Aim / Climb Hold (`SubAttack`)** | `Q` | **`Q`** | Kept on `Q` to avoid conflict with `W` (Kick/Fist Attack) |
 | **Cancel / Dismount / Climb Drop (`Cancel`)** | `R` | **`R`** | Kept on `R` in `inputmap.xml` so it does not conflict with `Q` (`SubAttack` / `Key_Climb_Hold`) |

@@ -1136,7 +1136,6 @@
 	</>
 	<Input Name="Key_LeftStick">
 		<GamePad Key="buttonLS" Method="downonce"/>
-		<KeyboardMouse Key="z" Method="downonce"/>
 		<KeyboardMouse Key="y" Method="downonce"/>
 	</>
 	<Input Name="Key_RightStick">
@@ -1274,7 +1273,6 @@
 
 	<Input Name="LeftStickDownOnce">
 		<GamePad Key="buttonLS" Method="downonce"/>
-		<KeyboardMouse Key="z" Method="downonce"/>
 		<KeyboardMouse Key="y" Method="downonce"/>
 	</>
 	<Input Name="RightStickDownOnce">
