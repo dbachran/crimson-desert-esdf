@@ -1,6 +1,6 @@
---- inputmap_common.xml	2026-11-06 22:11:20.909578909 +0100
-+++ ../ui/inputmap_common.xml	2026-11-08 22:10:35.054768887 +0100
-@@ -349,10 +349,10 @@
+--- inputmap_common.xml	2026-11-15 21:32:13.081240672 +0100
++++ ../ui/inputmap_common.xml	2026-11-15 21:47:24.248690184 +0100
+@@ -381,10 +381,10 @@
  	</>
  	<Input Name="MoveAnalog_ForGameAdvice">
  		<GamePad Key="leftstick" Method="analog"/>
@@ -15,7 +15,7 @@
  	</>
  	
  	<Input Name="SelectCameraDistance_ForGameAdvice">
-@@ -378,8 +378,8 @@
+@@ -410,8 +410,8 @@
  	<Input Name="ArmWrestlingIncreaseStrength">
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -26,7 +26,7 @@
  	</>
  	<Input Name="ArmWrestlingSkill">
  		<GamePad Key="buttonX" Method="press"/>
-@@ -393,10 +393,10 @@
+@@ -425,10 +425,10 @@
  	</>
  	<Input Name="FishingRod">
  		<GamePad Key="leftstick" Method="analog"/>
@@ -41,7 +41,7 @@
  	</>
  	<Input Name="FishingEndButton">
  		<GamePad Key="buttonB" Method="press"/>
-@@ -424,14 +424,14 @@
+@@ -456,14 +456,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -64,7 +64,7 @@
  	</>
  	<Input Name="GiftInventoryConfirm">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -461,10 +461,12 @@
+@@ -493,10 +493,12 @@
  	<Input Name="MilkingCowLTDownOnce">
  		<GamePad Key="buttonLT" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
  		<KeyboardMouse Key="z" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
@@ -77,7 +77,7 @@
  	</>
  	<Input Name="MilkingCowRTDownOnce">
  		<GamePad Key="buttonRT" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-@@ -482,7 +484,7 @@
+@@ -514,7 +516,7 @@
  <InputGroup Name="RockPaperSci" LayerName="UIHud_4">
  	<Input Name="RockPaperSciAPress">
  		<GamePad Key="buttonA" Method="press"/>
@@ -86,7 +86,7 @@
  	</>
  	<Input Name="RockPaperSciBPress">
  		<GamePad Key="buttonB" Method="press"/>
-@@ -494,16 +496,16 @@
+@@ -526,16 +528,16 @@
  	</>
  	<Input Name="RockPaperSciYPress">
  		<GamePad Key="buttonY" Method="press"/>
@@ -108,7 +108,7 @@
  	</>
  </InputGroup>
  <InputGroup Name="MiniGameInput" LayerName="UIHud_4">
-@@ -511,15 +513,15 @@
+@@ -543,15 +545,15 @@
  		<GamePad Key="buttonA" Method="downonce"/>
  		<GamePad Key="buttonA" Method="press"/>
  		<GamePad Key="buttonA" Method="release"/>
@@ -129,7 +129,7 @@
  	</>
  	<Input Name="MiniGameInput_BRelease" IgnoreGrantTime="True">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -536,8 +538,8 @@
+@@ -568,8 +570,8 @@
  	<Input Name="MiniGameInput_YRelease" IgnoreGrantTime="True">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -140,7 +140,7 @@
  	</>
  	<Input Name="MiniGameInput_DpadL_Release" IgnoreGrantTime="True">
  		<GamePad Key="padL" Method="downonce"/>
-@@ -573,11 +575,11 @@
+@@ -605,11 +607,11 @@
  	</>
  	<Input Name="GimmickInput_XDownOnce" Consume="True" DoNotConsume="GimmickInput_XRelease">
  		<GamePad Name="OverridePadKey" Key="buttonX" Method="downonce"/>
@@ -154,7 +154,7 @@
  	</>
  	<Input Name="GimmickInput_LBDownOnce" Consume="True" DoNotConsume="GimmickInput_LBRelease GimmickInput_LaunchDownOnce GimmickInput_LaunchRelease">
  		<GamePad Key="buttonLB" Method="downonce"/>
-@@ -598,35 +600,35 @@
+@@ -630,35 +632,35 @@
  	
  	<Input Name="GimmickInput_DPadLeftDownOnce" Consume="True" DoNotConsume="GimmickInput_DPadLeftRelease">
  		<GamePad Key="padL" Method="downonce"/>
@@ -198,7 +198,7 @@
  	</>
  
  	<!-- Display -->
-@@ -636,10 +638,10 @@
+@@ -668,10 +670,10 @@
  		<GamePad Key="padU" Method="downonce"/>
  		<GamePad Key="padD" Method="downonce"/>
  
@@ -212,7 +212,7 @@
  	</>
  	<Input Name="GimmickInput_LBRB">
  		<GamePad Key="buttonLB" Method="downonce"/>
-@@ -652,15 +654,15 @@
+@@ -684,15 +686,15 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonRT" Method="downonce"/>
  
@@ -232,7 +232,7 @@
  	</>
  
  	<Input Name="Gimmick_AimInteraction">
-@@ -671,19 +673,19 @@
+@@ -703,19 +705,19 @@
  
  	<Input Name="GimmickInput_LTDownOnce" Consume="True" DoNotConsume="GimmickInput_LTRelease GimmickInput_AimingDownOnce GimmickInput_AimingRelease">
  		<GamePad Name="OverridePadKey" Key="buttonLT" Method="downonce"/>
@@ -256,7 +256,7 @@
  	</>
  
  	<Input Name="GimmickInput_AimingDownOnce">
-@@ -706,10 +708,10 @@
+@@ -738,10 +740,10 @@
  
  	<Input Name="GimmickInput_LeftStick" Consume="True">
  		<GamePad Key="leftstick" Method="analog"/>
@@ -271,7 +271,7 @@
  	</>
  	<Input Name="GimmickInput_RightStick" Consume="True">
  		<GamePad Key="rightstick" Method="analog"/>
-@@ -725,11 +727,13 @@
+@@ -757,11 +759,13 @@
  		<GamePad Key="buttonLB" Method="downonce"/>
  		<KeyboardMouse Key="mouseL" Method="downonce"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -285,7 +285,7 @@
  	</>
  	<Input Name="GimmickInput_PinballRightDownOnce" IgnoreGrantTime="True" Consume="True" DoNotConsume="GimmickInput_PinballRightRelease">
  		<GamePad Key="buttonRB" Method="downonce"/>
-@@ -762,10 +766,10 @@
+@@ -794,10 +798,10 @@
  <InputGroup Name="InstallModeInput" LayerName="UIHud_4">
  	<Input Name="InstallActorMove">
  		<GamePad Key="leftstick" Method="analog"/>
@@ -300,7 +300,7 @@
  	</>
  	<Input Name="InstallActorRotate">
  		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-@@ -774,18 +778,20 @@
+@@ -806,18 +810,20 @@
  		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<KeyboardMouse Key="c" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
  		<KeyboardMouse Key="z" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
@@ -325,7 +325,7 @@
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
  	</>
-@@ -824,7 +830,7 @@
+@@ -856,7 +862,7 @@
  <InputGroup Name="UiInputGroup" LayerName="UIHud_4" BlockLowLayer="True">
  	<Input Name="WeaponQuickSlotEquip">
  		<GamePad Key="buttonA" Method="press"/>
@@ -334,7 +334,7 @@
  	</>
  	<Input Name="InventoryPackaging">
  		<GamePad Key="buttonRS" Method="press"/>
-@@ -840,14 +846,14 @@
+@@ -872,14 +878,14 @@
  	<Input Name="EquipItem">
  		<GamePad Key="buttonA" Method="downonce"/>
  		<GamePad Key="buttonA" Method="release"/>
@@ -353,7 +353,7 @@
  	</>
  	<Input Name="BlockDpadRightMenuOpen">
  		<GamePad Key="padR" Method="press"/>
-@@ -901,8 +907,8 @@
+@@ -933,8 +939,8 @@
  	<Input Name="GridTreeFold">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -364,7 +364,7 @@
  	</>
  	<Input Name="Confirm">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -911,7 +917,7 @@
+@@ -943,7 +949,7 @@
  		<GamePad Key="buttonA" Method="release"/>
  	</>
  	<Input Name="HorseSell">
@@ -373,7 +373,7 @@
  		<GamePad Key="buttonX" Method="press"/>
  	</>
  	<Input Name="SkillDetailOpen">
-@@ -928,10 +934,10 @@
+@@ -960,10 +966,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="repeat" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
  		<GamePad Key="padD" Method="repeat" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
@@ -388,7 +388,7 @@
  	</>
  	<Input Name="DialogBackKey">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -942,8 +948,8 @@
+@@ -974,8 +980,8 @@
  	<Input Name="DialogListDown">
  		<GamePad Key="padD" Method="downonce"/>
  		<GamePad Key="padD" Method="release"/>
@@ -399,7 +399,7 @@
  	</>
  	<Input Name="DialogListSelect">
  		<GamePad Key="buttonA" Method="downonce"/>
-@@ -954,8 +960,8 @@
+@@ -986,8 +992,8 @@
  	<Input Name="DialogListUp">
  		<GamePad Key="padU" Method="downonce"/>
  		<GamePad Key="padU" Method="release"/>
@@ -410,7 +410,7 @@
  	</>
  	<Input Name="EndSubtitle">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -966,32 +972,32 @@
+@@ -998,32 +1004,32 @@
  	<Input Name="EquipMoveItemDown">
  		<GamePad Key="padD" Method="downonce"/>
  		<GamePad Key="padD" Method="release"/>
@@ -453,7 +453,7 @@
  	</>
  	<Input Name="EscapeTitleView">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -1007,7 +1013,7 @@
+@@ -1039,7 +1045,7 @@
  	</>
  	<Input Name="InteractionStart">
  		<GamePad Key="buttonY" Method="press"/>
@@ -462,7 +462,7 @@
  	</>
  	<Input Name="InteractionEnd">
  		<GamePad Key="buttonX" Method="press"/>
-@@ -1023,53 +1029,53 @@
+@@ -1055,53 +1061,53 @@
  	</>
  	<Input Name="ListQuickSlotSelectLeft">
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
@@ -530,7 +530,7 @@
  	</>
  	<Input Name="ReleaseQuickSlot">
  		<GamePad Key="padU" Method="downonce"/>
-@@ -1080,14 +1086,14 @@
+@@ -1112,14 +1118,14 @@
  	<Input Name="Retry">
  		<GamePad Key="buttonA" Method="downonce"/>
  		<GamePad Key="buttonA" Method="release"/>
@@ -549,7 +549,7 @@
  	</>
  	<Input Name="ReviveSavePoint">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -1098,14 +1104,14 @@
+@@ -1130,14 +1136,14 @@
  	<Input Name="StartGameOffLineMode">
  		<GamePad Key="buttonA" Method="downonce"/>
  		<GamePad Key="buttonA" Method="release"/>
@@ -568,7 +568,7 @@
  	</>
  	<Input Name="UiBack">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -1135,19 +1141,21 @@
+@@ -1167,19 +1173,21 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -594,7 +594,7 @@
  	</>
  	<Input Name="UiSlotMoveDown">
  		<GamePad Key="padD" Method="downonce"/>
-@@ -1194,14 +1202,14 @@
+@@ -1226,14 +1234,14 @@
  	<Input Name="UiCommonY">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -613,7 +613,7 @@
  	</>
  	<Input Name="UiCommonB">
  		<KeyboardMouse Key="escape" Method="downonce"/>
-@@ -1222,8 +1230,8 @@
+@@ -1254,8 +1262,8 @@
  	<Input Name="UseArtifact">
  		<GamePad Key="buttonA" Method="downonce"/>
  		<GamePad Key="buttonA" Method="release"/>
@@ -624,7 +624,7 @@
  	</>
  	<Input Name="ConvertArtifact">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -1233,8 +1241,8 @@
+@@ -1265,8 +1273,8 @@
  	</>
  	<Input Name="WorldMapPinMarking">
  		<GamePad Key="buttonY" Method="press"/>
@@ -635,7 +635,7 @@
  	</>
  	<Input Name="RecitalC3" SimulateAnalogReset="true">
  		<KeyboardMouse Key="a" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
-@@ -1277,19 +1285,19 @@
+@@ -1309,19 +1317,19 @@
  	</>
  	<Input Name="NoteLane0">
  		<GamePad Key="buttonLT" Method="press"/>
@@ -659,7 +659,7 @@
  	</>
  	<Input Name="RecitalPlay" SimulateAnalogReset="true">
  		<GamePad Key="buttonLB" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
-@@ -1356,10 +1364,10 @@
+@@ -1388,10 +1396,10 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padR" Method="press" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
@@ -674,7 +674,7 @@
  	</>
  
  	<Input Name="MoveItemAxisX">
-@@ -1368,10 +1376,10 @@
+@@ -1400,10 +1408,10 @@
  		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padR" Method="repeat" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padL" Method="repeat" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
@@ -689,7 +689,7 @@
  	</>
  	<Input Name="MoveItemAxisY">
  		<!-- <GamePad Key="leftstick" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/> -->
-@@ -1379,10 +1387,10 @@
+@@ -1411,10 +1419,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -704,7 +704,7 @@
  	</>
  	<Input Name="MoveItemAxis" >
  		<!-- <GamePad Key="leftstick" Method="analog"/> -->
-@@ -1394,22 +1402,22 @@
+@@ -1426,22 +1434,22 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -737,7 +737,7 @@
  	</>
  	<Input Name="ChangeFilter">
  		<GamePad Key="buttonY" Method="press"/>
-@@ -1421,8 +1429,8 @@
+@@ -1453,8 +1461,8 @@
  	<Input Name="RegistItem">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -748,7 +748,7 @@
  	</>
  	<Input Name="ChangeNextOrderType">
  		<GamePad Key="buttonRS" Method="downonce"/>
-@@ -1437,20 +1445,22 @@
+@@ -1469,20 +1477,22 @@
  	<Input Name="UseItem">
  		<GamePad Key="buttonA" Method="downonce"/>
  		<GamePad Key="buttonA" Method="release"/>
@@ -775,7 +775,7 @@
  	</>
  	<Input Name="BackCharacterSelectView">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -1461,8 +1471,8 @@
+@@ -1493,8 +1503,8 @@
  	<Input Name="CreateCharacterSelectView">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -786,7 +786,7 @@
  	</>
  	<Input Name="BackCharacterListView">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -1485,14 +1495,14 @@
+@@ -1517,14 +1527,14 @@
  	<Input Name="CreateCharacterListView">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -805,7 +805,7 @@
  	</>
  	<Input Name="DeleteCharacterListView">
  		<GamePad Key="buttonX" Method="press"/>
-@@ -1508,11 +1518,11 @@
+@@ -1540,11 +1550,11 @@
  	</>
  	<Input Name="StartGameCharacterListView">
  		<GamePad Key="buttonA" Method="press"/>
@@ -819,7 +819,7 @@
  	</>
  	<Input Name="LogoutMenuX">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -1524,31 +1534,33 @@
+@@ -1556,31 +1566,33 @@
  	</>
  	<Input Name="SaveGameData">
  		<GamePad Key="buttonA" Method="press"/>
@@ -860,7 +860,7 @@
  	</>
  	<Input Name="MenuMoveRight">
  		<GamePad Key="buttonRB" Method="downonce"/>
-@@ -1558,15 +1570,15 @@
+@@ -1590,15 +1602,15 @@
  	</>
  	<Input Name="SubMenuMoveLeft">
  		<GamePad Key="buttonLT" Method="downonce"/>
@@ -880,7 +880,7 @@
  	</>
  	<Input Name="MainMenuClose">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -1640,8 +1652,8 @@
+@@ -1672,8 +1684,8 @@
  	</>
  	<Input Name="UpDownScroll">
  		<GamePad Key="leftstick" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
@@ -891,7 +891,7 @@
  	</>
  	<Input Name="LeftStickSelect">
  		<GamePad Key="leftstick" Method="analog"/>
-@@ -1658,10 +1670,10 @@
+@@ -1690,10 +1702,10 @@
  		<GamePad Key="buttonB" Method="release"/>
  	</>
  	<Input Name="WorldMapMove" SimulateAnalogReset="true">
@@ -906,7 +906,7 @@
  		<GamePad Key="leftstick" Method="analog"/>
  	</>
  	<Input Name="WorldMapDetail">
-@@ -1669,11 +1681,11 @@
+@@ -1701,11 +1713,11 @@
  		<GamePad Key="buttonX" Method="release"/>
  	</>
  	<Input Name="WorldMapZoomIn" SimulateAnalogReset="true">
@@ -920,7 +920,7 @@
  		<GamePad Key="buttonLT" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  	</>
  	<Input Name="WorldMapKeyListToggle">
-@@ -1711,8 +1723,8 @@
+@@ -1743,8 +1755,8 @@
  		<KeyboardMouse Key="h" Method="press"/>
  	</>
  	<Input Name="WorldMapZoom">
@@ -931,7 +931,7 @@
  		<GamePad Key="rightstick" Method="analog"/>
  	</>
  	<Input Name="WorldmapAbyssToggleLS">
-@@ -1725,7 +1737,7 @@
+@@ -1757,7 +1769,7 @@
  	</>
  	<Input Name="QuickSlotPress" SimulateAnalogReset="true">
  		<GamePad Key="padL" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
@@ -940,7 +940,7 @@
  	</>
  	<Input Name="QuickSlotUseEquipItem">
  		<GamePad Key="buttonY" Method="downonce"/>
-@@ -1785,8 +1797,8 @@
+@@ -1817,8 +1829,8 @@
  	<Input Name="StartGameOffLineMode2">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
@@ -951,7 +951,7 @@
  	</>
  	<Input Name="NewGameOffLineMode2">
  		<GamePad Key="buttonX" Method="press"/>
-@@ -1807,20 +1819,20 @@
+@@ -1839,20 +1851,20 @@
  	<Input Name="StartGameTitleView2">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -978,7 +978,7 @@
  	</>	
  	<Input Name="SettingsTitleView2">
  		<GamePad Key="start" Method="downonce"/>
-@@ -1846,24 +1858,24 @@
+@@ -1878,24 +1890,24 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -1015,7 +1015,7 @@
  	</>
  
  	<Input Name="SliderReleaseMoveItemAxis" >
-@@ -1871,10 +1883,10 @@
+@@ -1903,10 +1915,10 @@
  		<GamePad Key="padL" Method="release"/>
  		<GamePad Key="padU" Method="release"/>
  		<GamePad Key="padD" Method="release"/>
@@ -1029,7 +1029,7 @@
  	</>
  	<Input Name="SliderMoveAnalog">
  		<GamePad Key="leftstick" Method="analog" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-@@ -1904,30 +1916,30 @@
+@@ -1936,30 +1948,30 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -1073,7 +1073,7 @@
  	</>
  	<Input Name="SubSettingViewUiCommonA">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -1938,8 +1950,8 @@
+@@ -1970,8 +1982,8 @@
  	<Input Name="SubSettingViewUiCommonX">
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -1084,7 +1084,7 @@
  	</>	
  	<Input Name="SubSettingViewUiCommonSelect">
  		<GamePad Key="select" Method="downonce"/>
-@@ -2019,14 +2031,14 @@
+@@ -2051,14 +2063,14 @@
  		<KeyboardMouse Key="mouseX1" Method="release"/>
  	</>
  	<Input Name="CrossSaveRefresh">
@@ -1103,8 +1103,8 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -2046,20 +2058,20 @@
- 		<GamePad Key="buttonA" Method="release"/>
+@@ -2078,20 +2090,20 @@
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
  	</>
  	<Input Name="TradeManagementMoveItem2">
 -		<KeyboardMouse Key="e" Method="downonce"/>
@@ -1130,7 +1130,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -2073,27 +2085,29 @@
+@@ -2105,27 +2117,29 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -1168,7 +1168,7 @@
  	</>
  	<Input Name="Cancel12">
  		<KeyboardMouse Key="escape" Method="downonce"/>
-@@ -2113,14 +2127,14 @@
+@@ -2145,14 +2159,14 @@
  	<Input Name="MenuMoveLeft2">
  		<GamePad Key="buttonLB" Method="downonce"/>
  		<GamePad Key="buttonLB" Method="release"/>
@@ -1187,7 +1187,7 @@
  	</>
  	<Input Name="MainMenuCloseAll2" Consume="True">
  		<GamePad Key="start" Method="downonce"/>
-@@ -2158,14 +2172,14 @@
+@@ -2190,14 +2204,14 @@
  		<KeyboardMouse Key="space" Method="press"/>
  	</>
  	<Input Name="Confirm12">
@@ -1206,7 +1206,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -2178,15 +2192,17 @@
+@@ -2210,15 +2224,17 @@
  		<GamePad Key="buttonY" Method="press"/>
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1227,7 +1227,7 @@
  	</>
  	<Input Name="UiMenuMoveNext3">
  		<GamePad Key="buttonRT" Method="downonce"/>
-@@ -2198,7 +2214,9 @@
+@@ -2230,7 +2246,9 @@
  		<GamePad Key="padL" Method="downonce"/>
  		<GamePad Key="padL" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -1237,7 +1237,7 @@
  	</>
  	<Input Name="UiMenuMoveNextDpad">
  		<GamePad Key="padR" Method="downonce"/>
-@@ -2238,9 +2256,9 @@
+@@ -2270,9 +2288,9 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="press"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1249,8 +1249,8 @@
 +		<KeyboardMouse Key="q" Method="release"/>
  	</>
  	<Input Name="buttonB2_release">
- 		<GamePad Key="buttonB" Method="downonce"/>
-@@ -2264,15 +2282,15 @@
+ 		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+@@ -2296,15 +2314,15 @@
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="press"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -1271,7 +1271,7 @@
  	</>
  	<Input Name="InventoryToggleFoldItemGroup">
  		<GamePad Key="buttonLS" Method="downonce"/>
-@@ -2286,13 +2304,13 @@
+@@ -2318,13 +2336,13 @@
  		<GamePad Key="buttonY" Method="press"/>
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1289,7 +1289,7 @@
  	</>
  	<Input Name="ChangeNextOrderType2">
  		<GamePad Key="buttonRS" Method="downonce"/>
-@@ -2309,8 +2327,8 @@
+@@ -2341,8 +2359,8 @@
  	<Input Name="OpenCraftModal">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1300,7 +1300,7 @@
  	</>
  	<Input Name="MainMenuClose2">
  		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
-@@ -2381,24 +2399,24 @@
+@@ -2413,24 +2431,24 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -1337,7 +1337,7 @@
  	</>
  
  	<Input Name="DownOnceMoveItemAxis" >
-@@ -2406,20 +2424,20 @@
+@@ -2438,20 +2456,20 @@
  		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padU" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
@@ -1366,7 +1366,7 @@
  	</>
  	<Input Name="AnalogMoveItemAxis" >
  		<GamePad Key="leftstick" Method="analogtick" AnalogTick="0.005,0.35,0.005,..." AnalogDeadZone="0.4"/>
-@@ -2428,7 +2446,9 @@
+@@ -2460,7 +2478,9 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -1376,7 +1376,7 @@
  	</>
  
  	<Input Name="SubMenuMoveRight2">
-@@ -2465,14 +2485,14 @@
+@@ -2497,14 +2517,14 @@
  	<Input Name="LookItem2">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1395,7 +1395,7 @@
  	</>
  
  	<!-- vehicle view -->
-@@ -2488,10 +2508,10 @@
+@@ -2520,10 +2540,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="release" AnalogScaleX="0.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padD" Method="release" AnalogScaleX="0.000000" AnalogScaleY="0.000000"/>
@@ -1410,7 +1410,7 @@
  	</>
  	
  	<!-- quest view -->
-@@ -2501,10 +2521,10 @@
+@@ -2533,10 +2553,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -1425,7 +1425,7 @@
  	</>
  	<Input Name="GridTreeFold2">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -2521,8 +2541,8 @@
+@@ -2553,8 +2573,8 @@
  	<Input Name="GridTreeAllFold">
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -1436,7 +1436,7 @@
  	</>
  	<Input Name="UiSelect2">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -2539,14 +2559,14 @@
+@@ -2571,14 +2591,14 @@
  	<Input Name="UiQuestViewOnWorldMap2">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1455,7 +1455,7 @@
  	</>
  	<Input Name="UIHint">
  		<GamePad Key="buttonRS" Method="downonce"/>
-@@ -2577,8 +2597,8 @@
+@@ -2609,8 +2629,8 @@
  		<GamePad Key="buttonRS" Method="release"/>
  	</>
  	<Input Name="WorldMapKeyListToggle2">
@@ -1466,7 +1466,7 @@
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
  	</>
-@@ -2599,24 +2619,24 @@
+@@ -2631,24 +2651,24 @@
  		<GamePad Key="rightstick" Method="analog" AnalogScaleX="0.000000"/>
  	</>
  	<Input Name="WorldMapZoomOut2" SimulateAnalogReset="true">
@@ -1497,7 +1497,7 @@
  	</>
  	<Input Name="WorldMapPinMark">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -2636,35 +2656,35 @@
+@@ -2668,35 +2688,35 @@
  		<GamePad Key="buttonY" Method="press"/>
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1546,7 +1546,7 @@
  	</>
  	<Input Name="WorldMapMove2" SimulateAnalogReset="true">
  		<KeyboardMouse Key="mouseMove mouseL" Method="analog press"/>
-@@ -2698,8 +2718,8 @@
+@@ -2730,8 +2750,8 @@
  	<Input Name="CreateSaveSlotListView2">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1557,7 +1557,7 @@
  	</>
  	<Input Name="MoveItemAxisY9">
  		<!-- <GamePad Key="leftstick" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/> -->
-@@ -2707,10 +2727,10 @@
+@@ -2739,10 +2759,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -1572,7 +1572,7 @@
  	</>
  	<Input Name="MoveItemAxisY13">
  		<!-- <GamePad Key="leftstick" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/> -->
-@@ -2718,20 +2738,20 @@
+@@ -2750,20 +2770,20 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -1600,7 +1600,7 @@
  	</>
  	<Input Name="LoadGameData2">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -2802,30 +2822,30 @@
+@@ -2834,30 +2854,30 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -1644,7 +1644,7 @@
  	</>
  	<Input Name="SettingViewUiCommonA">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -2848,14 +2868,14 @@
+@@ -2880,14 +2900,14 @@
  	<Input Name="SettingViewUiCommonX">
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -1663,7 +1663,7 @@
  	</>	
  	<Input Name="SettingViewMainMenuClose">
  		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
-@@ -2867,20 +2887,20 @@
+@@ -2899,20 +2919,20 @@
  	<Input Name="SettingViewSubMenuMoveLeft">
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
@@ -1690,7 +1690,7 @@
  	</>
  	<Input Name="SkillDetailOpen3">
  		<GamePad Key="select" Method="downonce"/>
-@@ -2901,14 +2921,14 @@
+@@ -2933,14 +2953,14 @@
  	<Input Name="RadialListNextPage">
  		<GamePad Key="buttonRT" Method="downonce"/>
  		<GamePad Key="buttonRT" Method="release"/>
@@ -1709,7 +1709,7 @@
  	</>
  	<Input Name="EquipmentReset">
  		<GamePad Key="buttonY" Method="downonce"/>
-@@ -2919,8 +2939,8 @@
+@@ -2951,8 +2971,8 @@
  	<Input Name="MoveItemChangeCamera">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1720,7 +1720,7 @@
  	</>
  	<Input Name="MoveItemChangeSail">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -2963,9 +2983,9 @@
+@@ -2995,9 +3015,9 @@
  		<GamePad Key="buttonY" Method="press"/>
  		<GamePad Key="buttonY" Method="release"/>
  		<GamePad Key="buttonY" Method="downonce"/>
@@ -1733,7 +1733,7 @@
  	</>
  	<Input Name="GameActionGiveUp">
  		<GamePad Key="buttonX" Method="press"/>
-@@ -2981,15 +3001,15 @@
+@@ -3013,15 +3033,15 @@
  	<Input Name="SubMenuMoveLeft5" Consume="True">
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
@@ -1753,7 +1753,7 @@
  	</>
  </InputGroup>
  
-@@ -3007,10 +3027,10 @@
+@@ -3039,10 +3059,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="release" AnalogScaleX="0.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padD" Method="release" AnalogScaleX="0.000000" AnalogScaleY="0.000000"/>
@@ -1768,7 +1768,7 @@
  	</>
  	<Input Name="MouseScrollGuide">
  		<KeyboardMouse Key="mouseWheel" Method="analog"/>
-@@ -3038,7 +3058,9 @@
+@@ -3070,7 +3090,9 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -1778,7 +1778,7 @@
  	</>
  	<Input Name="MiniGameGuideNextPage">
  		<GamePad Key="buttonRT" Method="downonce"/>
-@@ -3124,14 +3146,14 @@
+@@ -3156,14 +3178,14 @@
  	<Input Name="ModalSliderLeft" >
  		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
@@ -1797,7 +1797,7 @@
  	</>
  	<Input Name="ModalConfirm3" IgnoreGrantTime="True">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -3180,47 +3202,47 @@
+@@ -3212,47 +3234,47 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -1869,7 +1869,7 @@
  	</>
  	<Input Name="TextModalConfirm" IgnoreGrantTime="True">
  		<KeyboardMouse Key="enter" Method="downonce"/>
-@@ -3247,9 +3269,9 @@
+@@ -3279,9 +3301,9 @@
  		<KeyboardMouse Key="t" Method="release"/>
  	</>
  	<Input Name="HousingConfirmModalRevert">
@@ -1882,7 +1882,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="press"/>
  		<GamePad Key="buttonY" Method="release"/>
-@@ -3277,8 +3299,8 @@
+@@ -3309,8 +3331,8 @@
  		<KeyboardMouse Key="escape" Method="release"/>
  	</>
  	<Input Name="ModalChangeUnit">
@@ -1893,7 +1893,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -3300,7 +3322,9 @@
+@@ -3332,7 +3354,9 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -1903,7 +1903,7 @@
  	</>
  	<Input Name="ModalItemDetailSelectNext">
  		<GamePad Key="buttonRT" Method="downonce"/>
-@@ -3344,20 +3368,20 @@
+@@ -3376,20 +3400,20 @@
  	<Input Name="ModalStatusPreOption">
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
@@ -1930,7 +1930,7 @@
  	</>
  	<Input Name="InputTextFocus">
  		<GamePad Key="buttonY" Method="press"/>
-@@ -3365,8 +3389,8 @@
+@@ -3397,8 +3421,8 @@
  	<Input Name="ModalMoveItemAllSelect">
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -1941,7 +1941,7 @@
  	</>
  </InputGroup>
  
-@@ -3535,8 +3559,10 @@
+@@ -3567,8 +3591,10 @@
  	<Input Name="QuickSlotLeft2">
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -1952,7 +1952,7 @@
  	</>
  	<Input Name="QuickSlotRight2">
  		<GamePad Key="buttonRT" Method="downonce"/>
-@@ -3553,8 +3579,8 @@
+@@ -3585,8 +3611,8 @@
  	<Input Name="InteractionY2">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -1963,7 +1963,7 @@
  	</>
  	<Input Name="InteractionA2">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -3565,8 +3591,8 @@
+@@ -3597,8 +3623,8 @@
  	<Input Name="InteractionB2">
  		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
  		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
@@ -1974,7 +1974,7 @@
  	</>
  
  </InputGroup>
-@@ -3639,19 +3665,19 @@
+@@ -3669,19 +3695,19 @@
  <InputGroup Name="QTEPanel" LayerName="QTE" BlockLowLayer="True">
  	<Input Name="QTEPadLeftDown">
  		<GamePad Key="buttonLB" Method="downonce"/>
@@ -1998,7 +1998,7 @@
  	</>
  	<Input Name="QTEPadXDown">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -3659,11 +3685,12 @@
+@@ -3689,11 +3715,12 @@
  	</>
  	<Input Name="QTEPadYDown">
  		<GamePad Key="buttonY" Method="downonce"/>
@@ -2012,7 +2012,7 @@
  	</>
  	<Input Name="QTEPadRBDown">
  		<GamePad Key="buttonRB" Method="downonce"/>
-@@ -3671,11 +3698,11 @@
+@@ -3701,11 +3728,11 @@
  	</>
  	<Input Name="QTEPadRTDown">
  		<GamePad Key="buttonRT" Method="downonce"/>
@@ -2026,7 +2026,7 @@
  	</>
  	<Input Name="QTEPadLSDown">
  		<GamePad Key="buttonLS" Method="downonce"/>
-@@ -3699,23 +3726,23 @@
+@@ -3729,23 +3756,23 @@
  	</>
  	<Input Name="QTEDPadUpDown">
  		<GamePad Key="padU" Method="downonce"/>
@@ -2055,10 +2055,10 @@
  	</>
  	<Input Name="QTEPressA">
  		<GamePad Key="buttonLS" Method="downonce"/>
-@@ -3733,25 +3760,25 @@
- 		<GamePad Key="buttonA" Method="press"/>
- 		<GamePad Key="buttonA" Method="release"/>
- 		<GamePad Key="buttonA" Method="downonce"/>
+@@ -3763,25 +3790,25 @@
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="press"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
 -		<KeyboardMouse Key="e" Method="press"/>
 -		<KeyboardMouse Key="e" Method="release"/>
 -		<KeyboardMouse Key="e" Method="downonce"/>
@@ -2067,9 +2067,9 @@
 +		<KeyboardMouse Key="a" Method="downonce"/>
  	</>
  	<Input Name="Retry3">
- 		<GamePad Key="buttonB" Method="press"/>
- 		<GamePad Key="buttonB" Method="release"/>
- 		<GamePad Key="buttonB" Method="downonce"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonB" Method="press"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
 -		<KeyboardMouse Key="q" Method="press"/>
 -		<KeyboardMouse Key="q" Method="release"/>
 -		<KeyboardMouse Key="q" Method="downonce"/>
@@ -2090,30 +2090,7 @@
  	</>
  	<Input Name="ReviveSavePoint2">
  		<GamePad Key="buttonX" Method="press"/>
-@@ -3770,14 +3797,14 @@
- 		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
- 		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
- 		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
--		<KeyboardMouse Key="a" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
--		<KeyboardMouse Key="d" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
--		<KeyboardMouse Key="s" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
--		<KeyboardMouse Key="w" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
--		<KeyboardMouse Key="a" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
--		<KeyboardMouse Key="d" Method="press" AnalogScaleX="1.000000" AnalogScaleY="0.000000" Time="0.5"/>
--		<KeyboardMouse Key="s" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
--		<KeyboardMouse Key="w" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
-+		<KeyboardMouse Key="s" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
-+		<KeyboardMouse Key="f" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-+		<KeyboardMouse Key="d" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
-+		<KeyboardMouse Key="e" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
-+		<KeyboardMouse Key="s" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
-+		<KeyboardMouse Key="f" Method="press" AnalogScaleX="1.000000" AnalogScaleY="0.000000" Time="0.5"/>
-+		<KeyboardMouse Key="d" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
-+		<KeyboardMouse Key="e" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
- 	</>
- </InputGroup>
- 
-@@ -3822,10 +3849,10 @@
+@@ -3842,10 +3869,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2128,7 +2105,7 @@
  	</>
  </InputGroup>
  
-@@ -3884,14 +3911,14 @@
+@@ -3904,14 +3931,14 @@
  	<Input Name="UiCommonY2" Consume="True">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -2138,8 +2115,8 @@
 +		<KeyboardMouse Key="w" Method="release"/>
  	</>
  	<Input Name="UiCommonA2" Consume="True">
- 		<GamePad Key="buttonA" Method="downonce"/>
- 		<GamePad Key="buttonA" Method="release"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 -		<KeyboardMouse Key="e" Method="downonce"/>
 -		<KeyboardMouse Key="e" Method="release"/>
 +		<KeyboardMouse Key="a" Method="downonce"/>
@@ -2147,7 +2124,7 @@
  	</>
  	<Input Name="UiCommonB2" Consume="True">
  		<KeyboardMouse Key="escape" Method="downonce"/>
-@@ -3907,30 +3934,30 @@
+@@ -3927,30 +3954,30 @@
  	</>
  	<Input Name="RodeoWresling2">
  		<GamePad Key="leftstick" Method="analog"/>
@@ -2169,8 +2146,8 @@
 +		<KeyboardMouse Key="w" Method="release"/>
  	</>
  	<Input Name="QuickSlotTabbarRight2">
- 		<GamePad Key="buttonRB" Method="downonce"/>
- 		<GamePad Key="buttonRB" Method="release"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonRB" Method="downonce"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonRB" Method="release"/>
 -		<KeyboardMouse Key="e" Method="downonce"/>
 -		<KeyboardMouse Key="e" Method="release"/>
 +		<KeyboardMouse Key="r" Method="downonce"/>
@@ -2189,7 +2166,7 @@
  	</>
  	<Input Name="InteractionY" Consume="True">
  		<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
-@@ -4031,8 +4058,8 @@
+@@ -4051,8 +4078,8 @@
  	<Input Name="WaitY" Consume="True">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -2200,7 +2177,7 @@
  	</>
  
  	<Input Name="InteractionMoveItemAxis" >
-@@ -4045,14 +4072,14 @@
+@@ -4065,14 +4092,14 @@
  		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padU" Method="release" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
  		<GamePad Key="padD" Method="release" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
@@ -2223,7 +2200,7 @@
  	</>
  	<Input Name="InteractionRightStickSelect">
  		<GamePad Key="rightstick" Method="analog"/>
-@@ -4066,8 +4093,8 @@
+@@ -4086,8 +4113,8 @@
  	<Input Name="ChangeStockList">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -2234,7 +2211,7 @@
  	</>
  	<Input Name="MoveItemAxis3" >
  		<!-- <GamePad Key="leftstick" Method="analog"/> -->
-@@ -4079,34 +4106,34 @@
+@@ -4099,34 +4126,34 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2285,7 +2262,7 @@
  	</>
  	<Input Name="Confirm3">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -4161,14 +4188,14 @@
+@@ -4181,14 +4208,14 @@
  	<Input Name="NpcStoreWorldMapTradeFilter">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -2304,7 +2281,7 @@
  	</>
  	<Input Name="StoreChangeSail">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -4211,14 +4238,14 @@
+@@ -4231,14 +4258,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2327,7 +2304,7 @@
  	</>
  
  	<Input Name="KuKuWorldMapZoom">
-@@ -4263,24 +4290,24 @@
+@@ -4283,24 +4310,24 @@
  	<Input Name="SubMenuMoveLeft3">
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
@@ -2360,7 +2337,7 @@
  	</>
  	<Input Name="MoveItemAxis4" >
  		<!-- <GamePad Key="leftstick" Method="analog"/> -->
-@@ -4292,14 +4319,14 @@
+@@ -4312,14 +4339,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2383,7 +2360,7 @@
  	</>
  	<Input Name="Confirm4">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -4321,7 +4348,9 @@
+@@ -4341,7 +4368,9 @@
  		<GamePad Key="buttonLB" Method="downonce"/>
  		<GamePad Key="buttonLB" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -2393,7 +2370,7 @@
  	</>
  	<Input Name="MenuMoveRight3">
  		<GamePad Key="buttonRB" Method="downonce"/>
-@@ -4332,8 +4361,8 @@
+@@ -4352,8 +4381,8 @@
  	<Input Name="NpcStoreTradeWorldMapTradeFilter">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -2404,7 +2381,7 @@
  	</>
  </InputGroup>
  
-@@ -4343,20 +4372,20 @@
+@@ -4363,20 +4392,20 @@
  		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padU" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
@@ -2433,7 +2410,7 @@
  	</>
  	<Input Name="Confirm5">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -4385,20 +4414,20 @@
+@@ -4405,20 +4434,20 @@
  		<GamePad Key="buttonY" Method="release"/>
  	</>
  	<Input Name="MoveWareHouseToVehicle">
@@ -2460,7 +2437,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -4418,7 +4447,9 @@
+@@ -4438,7 +4467,9 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -2470,7 +2447,7 @@
  	</>
  	<Input Name="UiMenuMoveNext2">
  		<GamePad Key="buttonRT" Method="downonce"/>
-@@ -4467,10 +4498,10 @@
+@@ -4487,10 +4518,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2485,7 +2462,7 @@
  	</>
  	<Input Name="Confirm6">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -4502,15 +4533,15 @@
+@@ -4522,15 +4553,15 @@
  		<GamePad Key="padR" Method="press" AnalogScaleX="1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  
@@ -2509,7 +2486,7 @@
  	</>
  	<Input Name="Confirm7">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -4519,8 +4550,8 @@
+@@ -4539,8 +4570,8 @@
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
  	</>
  	<Input Name="HorseSell2">
@@ -2520,7 +2497,7 @@
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
  	</>
-@@ -4537,14 +4568,14 @@
+@@ -4557,14 +4588,14 @@
  		<GamePad Key="buttonLS" Method="release"/>
  	</>
  	<Input Name="HorseStableEquipOpen">
@@ -2539,7 +2516,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -4564,10 +4595,10 @@
+@@ -4584,10 +4615,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="release" AnalogScaleX="0.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padD" Method="release" AnalogScaleX="0.000000" AnalogScaleY="0.000000"/>
@@ -2554,7 +2531,7 @@
  	</>
  </InputGroup>
  
-@@ -4578,10 +4609,10 @@
+@@ -4598,10 +4629,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2569,7 +2546,7 @@
  	</>
  	<Input Name="MoveItemAxis9">
  		<!-- <GamePad Key="leftstick" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/> -->
-@@ -4593,18 +4624,18 @@
+@@ -4613,18 +4644,18 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2598,7 +2575,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -4615,8 +4646,8 @@
+@@ -4635,8 +4666,8 @@
  		<KeyboardMouse Key="escape" Method="release"/>
  	</>
  	<Input Name="MercenaryFire">
@@ -2609,7 +2586,7 @@
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
  	</>
-@@ -4639,22 +4670,22 @@
+@@ -4659,22 +4690,22 @@
  	<Input Name="UnregistShipCrewMercenary">
  		<GamePad Name="OverridePadKey" Key="buttonX" Method="downonce"/>
  		<GamePad Name="OverridePadKey" Key="buttonX" Method="release"/>
@@ -2639,7 +2616,7 @@
  	</>
  </InputGroup>
  
-@@ -4669,14 +4700,14 @@
+@@ -4689,14 +4720,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2662,7 +2639,7 @@
  	</>
  	<Input Name="OperationSelect">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -4685,8 +4716,8 @@
+@@ -4705,8 +4736,8 @@
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>	
  	</>
  	<Input Name="OperationSkillDetailOpen">
@@ -2673,7 +2650,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -4709,8 +4740,8 @@
+@@ -4729,8 +4760,8 @@
  		<KeyboardMouse Key="space" Method="release"/>
  	</>
  	<Input Name="OperationConfirm">
@@ -2684,7 +2661,7 @@
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
  	</>
-@@ -4721,8 +4752,8 @@
+@@ -4741,8 +4772,8 @@
  		<GamePad Key="buttonY" Method="release"/>
  	</>
  	<Input Name="OperationCancel">
@@ -2695,7 +2672,7 @@
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
  	</>
-@@ -4737,7 +4768,9 @@
+@@ -4757,7 +4788,9 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -2705,7 +2682,7 @@
  	</>
  
  	<Input Name="OperationFilterTabbarRight" Consume="True">
-@@ -4750,15 +4783,15 @@
+@@ -4770,15 +4803,15 @@
  	<Input Name="OperationFilterHeaderTabbarLeft" Consume="True">
  		<GamePad Key="buttonLB" Method="downonce"/>
  		<GamePad Key="buttonLB" Method="release"/>
@@ -2725,7 +2702,7 @@
  	</>
  </InputGroup>
  
-@@ -4768,10 +4801,10 @@
+@@ -4788,10 +4821,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2740,7 +2717,7 @@
  	</>
  	<Input Name="FarmConfirm">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -4786,8 +4819,8 @@
+@@ -4806,8 +4839,8 @@
  		<GamePad Key="buttonX" Method="release"/>
  	</>
  	<Input Name="FarmButcher">
@@ -2751,7 +2728,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -4831,20 +4864,20 @@
+@@ -4851,20 +4884,20 @@
  		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padU" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
@@ -2780,7 +2757,7 @@
  	</>
  	<Input Name="PondConfirm">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -4853,8 +4886,8 @@
+@@ -4873,8 +4906,8 @@
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
  	</>
  	<Input Name="PondButcher">
@@ -2791,7 +2768,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -4915,28 +4948,28 @@
+@@ -4935,28 +4968,28 @@
  	<Input Name="ManagementRemoveMercenary">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -2830,7 +2807,7 @@
  	</>
  </InputGroup>
  
-@@ -4966,16 +4999,16 @@
+@@ -4986,16 +5019,16 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2853,7 +2830,7 @@
  	</>
  	<Input Name="ResetArtifact2">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -5014,30 +5047,30 @@
+@@ -5034,30 +5067,30 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2900,7 +2877,7 @@
  		<GamePad Key="leftstick" Method="analog"/>
  	</>
  	<Input Name="DyeViewRightStick">
-@@ -5053,18 +5086,20 @@
+@@ -5073,18 +5106,20 @@
  	<Input Name="DyeViewInteractionX">
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -2925,7 +2902,7 @@
  		<GamePad Key="start" Method="downonce"/>
  		<GamePad Key="start" Method="release"/>
  	</>
-@@ -5093,32 +5128,32 @@
+@@ -5113,32 +5148,32 @@
  	<Input Name="DyeViewEquipmentConditionSetRB">
  		<GamePad Key="buttonRB" Method="downonce"/>
  		<GamePad Key="buttonRB" Method="release"/>
@@ -2968,7 +2945,7 @@
  	</>
  
  	<Input Name="DyeChangeNextType">
-@@ -5199,10 +5234,10 @@
+@@ -5219,10 +5254,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -2983,7 +2960,7 @@
  	</>
  	<Input Name="MajorControlExit">
  		<GamePad Key="buttonB" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
-@@ -5220,16 +5255,16 @@
+@@ -5240,16 +5275,16 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3006,7 +2983,7 @@
  	</>
  	<Input Name="UiClose">
  		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
-@@ -5253,26 +5288,26 @@
+@@ -5273,26 +5308,26 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3045,7 +3022,7 @@
  	</>
  	<Input Name="FactionResearchClose">
  		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
-@@ -5286,6 +5321,7 @@
+@@ -5306,6 +5341,7 @@
  	</>
  	<Input Name="FactionResearchRewardRightStick">
  		<KeyboardMouse Key="z" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
@@ -3053,7 +3030,7 @@
  		<KeyboardMouse Key="c" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
  		<GamePad Key="rightstick" Method="analog"/>
  	</>	
-@@ -5311,36 +5347,36 @@
+@@ -5331,36 +5367,36 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3106,7 +3083,7 @@
  	</>
  	<Input Name="UseItem3">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -5367,26 +5403,26 @@
+@@ -5387,26 +5423,26 @@
  	<Input Name="FocusRecipe">
  		<GamePad Key="buttonRT" Method="downonce"/>
  		<GamePad Key="buttonRT" Method="release"/>
@@ -3141,7 +3118,7 @@
  	</>
  
  	<Input Name="TransferEnableCharacterRotation">
-@@ -5397,29 +5433,31 @@
+@@ -5417,29 +5453,31 @@
  	</>
  
  	<Input Name="TransferViewRightStick">
@@ -3179,7 +3156,7 @@
  	</>
  	<Input Name="EnchantChangeNextInventory">
  		<GamePad Key="buttonRB" Method="downonce"/>
-@@ -5440,14 +5478,14 @@
+@@ -5460,14 +5498,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3202,7 +3179,7 @@
  	</>
  	<Input Name="ExtractStart">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -5468,14 +5506,14 @@
+@@ -5488,14 +5526,14 @@
  	<Input Name="ExtractChangePreOption">
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
@@ -3221,7 +3198,7 @@
  	</>
  </InputGroup>
  
-@@ -5486,10 +5524,10 @@
+@@ -5506,10 +5544,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3236,7 +3213,7 @@
  	</>
  	<Input Name="MoveRecipeAxisSocket">
  		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-@@ -5500,14 +5538,14 @@
+@@ -5520,14 +5558,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3259,7 +3236,7 @@
  	</>
  	<Input Name="SelectItemSocket">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -5518,8 +5556,8 @@
+@@ -5538,8 +5576,8 @@
  	<Input Name="UseItemSocket">
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -3270,7 +3247,7 @@
  	</>
  	<Input Name="CancelSocket">
  		<KeyboardMouse Key="escape" Method="downonce"/>
-@@ -5543,14 +5581,14 @@
+@@ -5563,14 +5601,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3293,16 +3270,7 @@
  	</>
  	<Input Name="ConfirmBank">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -5573,7 +5611,7 @@
- <InputGroup Name="InstallSelectPanel" LayerName="UIMainMenu" BlockLowLayer="True">
- 	<Input Name="HousingModeChange">
- 		<GamePad Key="start" Method="downonce"/>
--		<KeyboardMouse Key="f" Method="downonce"/>
-+		<KeyboardMouse Key="w" Method="downonce"/>
- 	</>
- 	<Input Name="MoveItemAxis7">
- 		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-@@ -5584,14 +5622,14 @@
+@@ -5604,14 +5642,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3325,7 +3293,7 @@
  	</>
  	<Input Name="UseItem4">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -5619,7 +5657,9 @@
+@@ -5639,7 +5677,9 @@
  		<GamePad Key="buttonLB" Method="downonce"/>
  		<GamePad Key="buttonLB" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -3335,7 +3303,7 @@
  	</>
  	<Input Name="HousingCategoryNext">
  		<GamePad Key="buttonRB" Method="downonce"/>
-@@ -5630,14 +5670,14 @@
+@@ -5650,14 +5690,14 @@
  	<Input Name="HousingTabbarPrev">
  		<GamePad Key="buttonLB" Method="downonce"/>
  		<GamePad Key="buttonLB" Method="release"/>
@@ -3354,7 +3322,7 @@
  	</>
  	<Input Name="HousingSubTabbarPrev">
  		<GamePad Key="buttonLT" Method="downonce"/>
-@@ -5676,8 +5716,8 @@
+@@ -5696,8 +5736,8 @@
  	</Input>
  
  	<Input Name="InstallOpenMenu_UI">
@@ -3365,7 +3333,7 @@
  		<Mouse Key="mouseM" Method="downonce"/>
  		<Mouse Key="mouseM" Method="release"/>
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -5702,14 +5742,14 @@
+@@ -5722,14 +5762,14 @@
  
  	<Input Name="VHousing_CameraMove_UI">
  		<GamePad Key="leftstick" Method="analog"/>
@@ -3384,7 +3352,7 @@
  		<KeyboardMouse Key="mouseMove mouseL" Method="analog press"/>
  	</Input>
  
-@@ -5757,8 +5797,8 @@
+@@ -5777,8 +5817,8 @@
  	</Input>
  
  	<Input Name="VHousing_Delete_UI">
@@ -3395,7 +3363,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</Input>
-@@ -5792,12 +5832,12 @@
+@@ -5812,12 +5852,12 @@
  	<Input Name="HousingSwitchRoom">
  		<GamePad Key="buttonRB" Method="downonce" AnalogScaleX="1.000000"/>
  		<GamePad Key="buttonLB" Method="downonce" AnalogScaleX="-1.000000"/>
@@ -3412,7 +3380,7 @@
  	</>	
  
  	<Input Name="HousingDemolishPath">
-@@ -5816,10 +5856,10 @@
+@@ -5836,10 +5876,10 @@
  	</>
  	
  	<Input Name="VHousing_Legacy_ObjectRotate_UI">
@@ -3427,7 +3395,7 @@
  		<GamePad Key="buttonRB" Method="downonce" AnalogScaleX="1.000000"/>
  		<GamePad Key="buttonLB" Method="downonce" AnalogScaleX="-1.000000"/>
  		<GamePad Key="buttonRB" Method="release" AnalogScaleX="1.000000"/>
-@@ -5840,10 +5880,10 @@
+@@ -5860,10 +5900,10 @@
  
  
  	<Input Name="VHousing_Legacy_CameraMove_UI">
@@ -3440,7 +3408,7 @@
  		<KeyboardMouse Key="mouseMove mouseL" Method="analog press"/>
  		<GamePad Key="leftstick" Method="analog"/>
  	</Input>
-@@ -5854,8 +5894,8 @@
+@@ -5874,8 +5914,8 @@
  	</Input>
  
  	<Input Name="VHousing_Legacy_Delete_UI">
@@ -3451,7 +3419,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</Input>
-@@ -5916,10 +5956,10 @@
+@@ -5943,10 +5983,10 @@
  <InputGroup Name="InstallModePanel" LayerName="UIHud_4">
  	<Input Name="InstallActorMove2">
  		<GamePad Key="leftstick" Method="analog"/>
@@ -3466,7 +3434,7 @@
  	</>
  	<Input Name="InstallActorRotate2">
  		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-@@ -5928,12 +5968,14 @@
+@@ -5955,12 +5995,14 @@
  		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<KeyboardMouse Key="c" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
  		<KeyboardMouse Key="z" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
@@ -3483,7 +3451,7 @@
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
  	</>
-@@ -5950,8 +5992,8 @@
+@@ -5977,8 +6019,8 @@
  		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
  	</>
  	<Input Name="UnInstall2">
@@ -3494,7 +3462,7 @@
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
  	</>
-@@ -5965,18 +6007,20 @@
+@@ -5992,18 +6034,20 @@
  		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<KeyboardMouse Key="z" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
@@ -3517,7 +3485,7 @@
  	</>
  	<Input Name="MoveItemAxis8" >
  		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-@@ -5987,24 +6031,24 @@
+@@ -6014,24 +6058,24 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3553,7 +3521,7 @@
  	</>
  	<Input Name="Manufacture3">
  		<GamePad Key="buttonY" Method="press"/>
-@@ -6024,56 +6068,56 @@
+@@ -6051,56 +6095,56 @@
  		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padU" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
@@ -3613,16 +3581,16 @@
 +		<KeyboardMouse Key="r" Method="release"/>
  	</>
  	<Input Name="UseItem6">
- 		<GamePad Key="buttonA" Method="downonce"/>
- 		<GamePad Key="buttonA" Method="release"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 -		<KeyboardMouse Key="f" Method="downonce"/>
 -		<KeyboardMouse Key="f" Method="release"/>
 +		<KeyboardMouse Key="a" Method="downonce"/>
 +		<KeyboardMouse Key="a" Method="release"/>
  	</>
  	<Input Name="UiSelect4">
- 		<GamePad Key="buttonA" Method="downonce"/>
- 		<GamePad Key="buttonA" Method="release"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+ 		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 -		<KeyboardMouse Key="e" Method="downonce"/>
 -		<KeyboardMouse Key="e" Method="release"/>
 +		<KeyboardMouse Key="a" Method="downonce"/>
@@ -3630,7 +3598,7 @@
  	</>
  	<Input Name="RecipeSelect">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -6084,14 +6128,14 @@
+@@ -6111,14 +6155,14 @@
  	<Input Name="Manufacture4">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -3649,7 +3617,7 @@
  	</>
  	<Input Name="CookingChangeCompare">
  		<GamePad Key="buttonLS" Method="downonce"/>
-@@ -6104,10 +6148,10 @@
+@@ -6131,10 +6175,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3664,7 +3632,7 @@
  	</>
  	<Input Name="Cancel7">
  		<KeyboardMouse Key="escape" Method="downonce"/>
-@@ -6133,8 +6177,11 @@
+@@ -6160,8 +6204,11 @@
  		<GamePad Key="padL" Method="downonce"/>
  		<GamePad Key="padL" Method="release"/>
  		<KeyboardMouse Key="z" Method="press"/>
@@ -3676,7 +3644,7 @@
  	</>
  	<Input Name="CardCombinationPress3">
  		<GamePad Key="padU" Method="press"/>
-@@ -6154,23 +6201,23 @@
+@@ -6181,23 +6228,23 @@
  		<GamePad Key="buttonRT" Method="press"/>
  		<GamePad Key="buttonRT" Method="downonce"/>
  		<GamePad Key="buttonRT" Method="release"/>
@@ -3708,7 +3676,7 @@
  	</>
  	<Input Name="CardMiniGameButtonB">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -6201,24 +6248,24 @@
+@@ -6228,24 +6275,24 @@
  	<Input Name="CardMiniGameButtonRB">
  		<GamePad Key="buttonRB" Method="downonce"/>
  		<GamePad Key="buttonRB" Method="release"/>
@@ -3740,7 +3708,7 @@
  	</>
  	<Input Name="CardMiniGamePressLSRS" EnableBlockTrigger="True">
  		<GamePad Key="buttonLS buttonRS" Method="press"/>
-@@ -6255,22 +6302,22 @@
+@@ -6282,22 +6329,22 @@
  		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padU" Method="release" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
  		<GamePad Key="padD" Method="release" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/> -->
@@ -3774,7 +3742,7 @@
  	</>
  	<Input Name="CardMiniGameButtonY2">
  		<GamePad Key="buttonY" Method="downonce"/>
-@@ -6292,8 +6339,11 @@
+@@ -6319,8 +6366,11 @@
  		<GamePad Key="padL" Method="downonce"/>
  		<GamePad Key="padL" Method="release"/>
  		<KeyboardMouse Key="z" Method="press"/>
@@ -3786,7 +3754,7 @@
  	</>
  	<Input Name="MiniGameCombinationPress2">
  		<GamePad Key="padU" Method="press"/>
-@@ -6307,23 +6357,23 @@
+@@ -6334,23 +6384,23 @@
  		<GamePad Key="buttonRT" Method="press"/>
  		<GamePad Key="buttonRT" Method="downonce"/>
  		<GamePad Key="buttonRT" Method="release"/>
@@ -3818,7 +3786,7 @@
  	</>
  	<Input Name="MiniGameWithActionButtonB">
  		<GamePad Key="buttonB" Method="downonce"/>
-@@ -6336,16 +6386,16 @@
+@@ -6363,16 +6413,16 @@
  <InputGroup Name="InspectPanel" LayerName="UIHud_4">
  	<Input Name="UpDownScroll2" Consume="True">
  		<GamePad Key="leftstick" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
@@ -3839,7 +3807,7 @@
  	</>
  	<Input Name="MoveItemAxisY10">
  		<!-- <GamePad Key="leftstick" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/> -->
-@@ -6353,10 +6403,10 @@
+@@ -6380,10 +6430,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3854,7 +3822,7 @@
  	</>
  	<Input Name="DeleteCharacterListView2">
  		<GamePad Key="buttonX" Method="press"/>
-@@ -6370,25 +6420,25 @@
+@@ -6397,25 +6447,25 @@
  	</>
  	<Input Name="StartGameCharacterListView2">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="press"/>
@@ -3885,7 +3853,7 @@
  	</>
  	<Input Name="Cancel8">
  		<KeyboardMouse Key="escape" Method="downonce"/>
-@@ -6401,8 +6451,8 @@
+@@ -6428,8 +6478,8 @@
  <InputGroup Name="LetterPanel" LayerName="UIHud_4">
  	<Input Name="UpDownScroll3">
  		<GamePad Key="leftstick" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
@@ -3895,8 +3863,8 @@
 +		<KeyboardMouse Key="d" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  	</>
  	<Input Name="PushInventory2">
- 		<GamePad Key="buttonB" Method="downonce"/>
-@@ -6419,10 +6469,10 @@
+ 		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+@@ -6446,10 +6496,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3911,7 +3879,7 @@
  	</>
  	<Input Name="Confirm8">
  		<KeyboardMouse Key="space" Method="downonce"/>
-@@ -6449,20 +6499,20 @@
+@@ -6476,20 +6526,20 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -3942,7 +3910,7 @@
  	</>
  	<Input Name="RepairEquipped">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -6496,15 +6546,15 @@
+@@ -6523,15 +6573,15 @@
  <InputGroup Name="RadioPanel" LayerName="UIMainMenu">
  	<Input Name="SubMenuMoveLeft4">
  		<GamePad Key="buttonLT" Method="downonce"/>
@@ -3962,7 +3930,7 @@
  	</>
  </InputGroup>
  
-@@ -6518,9 +6568,11 @@
+@@ -6545,9 +6595,11 @@
  		<KeyboardMouse Key="a" Method="press"/>
  		<KeyboardMouse Key="s" Method="press"/>
  		<KeyboardMouse Key="d" Method="press"/>
@@ -3974,7 +3942,7 @@
  		<KeyboardMouse Key="x" Method="press"/>
  		<KeyboardMouse Key="c" Method="press"/>
  		<KeyboardMouse Key="r" Method="press"/>
-@@ -6545,8 +6597,8 @@
+@@ -6572,8 +6624,8 @@
  
  <InputGroup Name="DebugInput" LayerName="Debug">
  	<Input Name="Debug_A">
@@ -3985,7 +3953,7 @@
  	</>
  	<Input Name="Debug_AltDown">
  		<KeyboardMouse Key="alt" Method="press"/>
-@@ -6580,8 +6632,8 @@
+@@ -6607,8 +6659,8 @@
  	</>
  
  	<Input Name="Debug_D">
@@ -3996,7 +3964,7 @@
  	</>
  	<Input Name="Debug_Down">
  		<KeyboardMouse Key="down" Method="press"/>
-@@ -6590,8 +6642,8 @@
+@@ -6617,8 +6669,8 @@
  		<KeyboardMouse Key="down" Method="downonce"/>
  	</>
  	<Input Name="Debug_E">
@@ -4007,7 +3975,7 @@
  	</>
  	<Input Name="Debug_Left">
  		<KeyboardMouse Key="left" Method="press"/>
-@@ -6636,8 +6688,8 @@
+@@ -6663,8 +6715,8 @@
  		<KeyboardMouse Key="mouseWheel" Method="analog"/>
  	</>
  	<Input Name="Debug_Q">
@@ -4018,7 +3986,7 @@
  	</>
  	<Input Name="Debug_Right">
  		<KeyboardMouse Key="right" Method="press"/>
-@@ -6658,8 +6710,8 @@
+@@ -6685,8 +6737,8 @@
  		<GamePad Key="buttonRT" Method="analog"/>
  	</>
  	<Input Name="Debug_S">
@@ -4029,7 +3997,7 @@
  	</>
  	<Input Name="Debug_ShiftDown">
  		<KeyboardMouse Key="shift" Method="press"/>
-@@ -6701,8 +6753,8 @@
+@@ -6728,8 +6780,8 @@
  		<KeyboardMouse Key="backspace" Method="downonce"/>
  	</>
  	<Input Name="Debug_W">
@@ -4040,7 +4008,7 @@
  	</>
  	<Input Name="Debug_PadUp">
  		<GamePad Key="padU" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
-@@ -6907,8 +6959,8 @@
+@@ -6934,8 +6986,8 @@
  	<Input Name="FixObserveNodeTooltip">
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -4051,7 +4019,7 @@
  	</>
  	<Input Name="CloseObserverPanel">
  		<KeyboardMouse Key="escape" Method="downonce"/>
-@@ -6944,7 +6996,9 @@
+@@ -6971,7 +7023,9 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -4061,7 +4029,7 @@
  	</>
  
  	<Input Name="SubMenuMoveRight6" Consume="True">
-@@ -6958,7 +7012,9 @@
+@@ -6985,7 +7039,9 @@
  		<GamePad Key="buttonLB" Method="downonce"/>
  		<GamePad Key="buttonLB" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -4071,7 +4039,7 @@
  	</>
  
  	<Input Name="SubMenuMoveRight7" Consume="True">
-@@ -6973,10 +7029,10 @@
+@@ -7000,10 +7056,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="release" AnalogScaleX="0.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padD" Method="release" AnalogScaleX="0.000000" AnalogScaleY="0.000000"/>
@@ -4086,7 +4054,7 @@
  	</>
  
  	<Input Name="MercenarySkillcroll">
-@@ -6988,10 +7044,10 @@
+@@ -7015,10 +7071,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -4101,7 +4069,7 @@
  	</>
  
  	<Input Name="FixTooltipClose">
-@@ -7022,14 +7078,14 @@
+@@ -7049,14 +7105,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -4124,7 +4092,7 @@
  	</>
  
  	<Input Name="FixTooltipMoveSkillTreeItem">
-@@ -7044,8 +7100,8 @@
+@@ -7071,8 +7127,8 @@
  	</>
  
  	<Input Name="FixTooltipToggle2">
@@ -4135,7 +4103,7 @@
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
  	</>
-@@ -7060,8 +7116,8 @@
+@@ -7087,8 +7143,8 @@
  	<Input Name="FixTooltipTeleport">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -4146,7 +4114,7 @@
  	</>
  </InputGroup>
  
-@@ -7071,10 +7127,10 @@
+@@ -7098,10 +7154,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -4161,7 +4129,7 @@
  	</>
  
  	<Input Name="FilterGroupConfirm">
-@@ -7087,8 +7143,8 @@
+@@ -7114,8 +7170,8 @@
  	<Input Name="FilterGroupFoldUnfold">		
  		<GamePad Key="buttonX" Method="downonce"/>
  		<GamePad Key="buttonX" Method="release"/>
@@ -4172,7 +4140,7 @@
  	</>
  
  	<Input Name="FilterGroupAllIconShowHide">
-@@ -7119,12 +7175,12 @@
+@@ -7146,12 +7202,12 @@
  		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padR" Method="release" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padL" Method="release" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
@@ -4191,7 +4159,7 @@
  	</>
  </InputGroup>
  
-@@ -7134,10 +7190,10 @@
+@@ -7161,10 +7217,10 @@
  		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padR" Method="press" AnalogScaleX="1.000000" AnalogScaleY="0.000000" Time="0.5"/>
@@ -4206,7 +4174,7 @@
  	</>
  
  	<Input Name="WorldMapPinMarkerColorListMove">
-@@ -7145,10 +7201,10 @@
+@@ -7172,10 +7228,10 @@
  		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -4221,7 +4189,7 @@
  	</>
  
  	<Input Name="PinMarkerConfirm">
-@@ -7178,7 +7234,9 @@
+@@ -7205,7 +7261,9 @@
  		<GamePad Key="buttonLT" Method="downonce"/>
  		<GamePad Key="buttonLT" Method="release"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -4231,7 +4199,7 @@
  	</>
  
  	<Input Name="SubMenuMoveRight8" Consume="True">
-@@ -7205,8 +7263,8 @@
+@@ -7232,8 +7290,8 @@
  	<Input Name="PhotoModeCapture">
  		<GamePad Key="buttonY" Method="downonce"/>
  		<GamePad Key="buttonY" Method="release"/>
@@ -4242,7 +4210,7 @@
  	</>
  	<Input Name="PhotoModeShowHideOption">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -7240,7 +7298,9 @@
+@@ -7267,7 +7325,9 @@
  		<GamePad Key="buttonLB" Method="downonce"/>
  		<GamePad Key="buttonLB" Method="press" Time="0.5"/>
  		<KeyboardMouse Key="z" Method="downonce"/>
@@ -4252,7 +4220,7 @@
  	</>
  	<Input Name="PhotoModeSelectNext">
  		<GamePad Key="buttonRB" Method="downonce"/>
-@@ -7257,16 +7317,16 @@
+@@ -7284,16 +7344,16 @@
  		<GamePad Key="buttonRT" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
  		<GamePad Key="buttonRT" Method="press" AnalogScaleX="1.000000" AnalogScaleY="0.000000" Time="0.2"/>
  		
@@ -4273,7 +4241,7 @@
  	</>
  
  	<Input Name="PhotoModeCameraOptionSelect">
-@@ -7318,10 +7378,10 @@
+@@ -7345,10 +7405,10 @@
  	<Input Name="PhotoModeCameraMove">
  		<GamePad Key="leftstick" Method="analog"/>
  		
@@ -4287,7 +4255,7 @@
  	</>	
  
  	<Input Name="PhotoModeCameraPrecisionMove">
-@@ -7345,14 +7405,14 @@
+@@ -7372,14 +7432,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -4310,7 +4278,7 @@
  	</>
  	<Input Name="ExtraRewardClosePress">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -7374,14 +7434,14 @@
+@@ -7401,14 +7461,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
@@ -4333,7 +4301,7 @@
  	</>
  	<Input Name="FactionContributionChangeSortType">
  		<GamePad Key="buttonRS" Method="downonce"/>
-@@ -7417,14 +7477,14 @@
+@@ -7444,14 +7504,14 @@
  		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
  		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
  		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>

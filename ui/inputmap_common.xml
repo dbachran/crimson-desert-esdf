@@ -247,6 +247,7 @@
 	<Input Name="UnequipItem2"/>
 	<Input Name="ExtractStart"/>
 	<Input Name="GiftInventoryConfirm"/>
+	<Input Name="InteractionA"/>
 	<Input Name="InteractionA2"/>
 	<Input Name="SelectItemSocket"/>
 	<Input Name="KuKuConfirm"/>
@@ -280,6 +281,20 @@
 	<Input Name="PondConfirm"/>
 	<Input Name="UseItem4"/>
 	<Input Name="WarningNoticeYes"/>
+	<Input Name="RegistShipCrewMercenary"/>
+	<Input Name="BossRematchYes"/>
+	<Input Name="WorldMapKeyItemToggle2"/>
+	<Input Name="Retry2"/>
+	<Input Name="VHousing_Apply_UI"/>
+	<Input Name="VHousing_Legacy_Apply_UI"/>
+	<Input Name="VHousing_Demolish_Delete_UI"/>
+	<Input Name="UiCommonA2"/>
+	<Input Name="UseItem6"/>
+	<Input Name="UiSelect4"/>
+	<Input Name="LoadGameData3"/>
+	<Input Name="SettingViewUiCommonA2"/>
+	<Input Name="OpenAll"/>
+	<Input Name="TradeManagementMoveItem1"/>
 </>
 
 <SubGroupForPad Name="Key_ButtonB_SubGroup_Common" UIName="취소" UIDesc="취소" NeedHide="True">
@@ -340,6 +355,23 @@
 	<Input Name="PondMenuClose"/>
 	<Input Name="InteractionCancel"/>
 	<Input Name="WarningNoticeNo"/>
+	<Input Name="Cancel12"/>
+	<Input Name="MiniGameLeaderboardClose"/>
+	<Input Name="BossRematchNo"/>
+	<Input Name="PushInventory2"/>
+	<Input Name="Retry3"/>
+	<Input Name="VHousing_Cancel_UI"/>
+	<Input Name="VHousing_Legacy_Cancel_UI"/>
+	<Input Name="HousingDemolishCancel"/>
+	<Input Name="CardMiniGameButtonB2"/>
+	<Input Name="CloseAllPress2"/>
+	<Input Name="UiCommonB2"/>
+	<Input Name="FocusOut_XXX"/>
+	<Input Name="UiBack4"/>
+	<Input Name="buttonB_downonce"/>
+	<Input Name="buttonB2_release"/>
+	<Input Name="Cancel2"/>
+	<Input Name="HudCancelDetectMode"/>
 </>
 
 <InputGroup Name="ForGameAdvice_XXX" LayerName="Action">
@@ -2054,8 +2086,8 @@
 	<Input Name="TradeManagementMoveItem1">
 		<KeyboardMouse Key="space" Method="downonce"/>
 		<KeyboardMouse Key="space" Method="release"/>
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 	</>
 	<Input Name="TradeManagementMoveItem2">
 		<KeyboardMouse Key="a" Method="downonce"/>
@@ -2164,9 +2196,9 @@
 	</>
 
 	<Input Name="OpenAll">
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
-		<GamePad Key="buttonA" Method="press"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="press"/>
 		<KeyboardMouse Key="space" Method="downonce"/>
 		<KeyboardMouse Key="space" Method="release"/>
 		<KeyboardMouse Key="space" Method="press"/>
@@ -2261,11 +2293,11 @@
 		<KeyboardMouse Key="q" Method="release"/>
 	</>
 	<Input Name="buttonB2_release">
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 	</>
 	<Input Name="buttonB_downonce">
-		<GamePad Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
 		<KeyboardMouse Key="escape" Method="downonce"/>
 	</>
 	<Input Name="buttonB_release">
@@ -2579,8 +2611,8 @@
 	<Input Name="Cancel2">
 		<KeyboardMouse Key="escape" Method="downonce"/>
 		<KeyboardMouse Key="escape" Method="release"/>
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 	</>
 
 	<!-- worldmap -->
@@ -2712,8 +2744,8 @@
 	<Input Name="WorldMapKeyItemToggle2">
 		<KeyboardMouse Key="space" Method="downonce"/>
 		<KeyboardMouse Key="space" Method="release"/>
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 	</>
 	<Input Name="CreateSaveSlotListView2">
 		<GamePad Key="buttonY" Method="downonce"/>
@@ -2772,14 +2804,14 @@
 		<KeyboardMouse Key="t" Method="release"/>
 	</>
 	<Input Name="LoadGameData3">
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 		<KeyboardMouse Key="space" Method="downonce"/>
 		<KeyboardMouse Key="space" Method="release"/>
 	</>
 	<Input Name="UiBack4">
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 		<KeyboardMouse Key="escape" Method="downonce"/>
 		<KeyboardMouse Key="escape" Method="release"/>
 	</>
@@ -2854,8 +2886,8 @@
 		<KeyboardMouse Key="space" Method="release"/>
 	</>	
 	<Input Name="SettingViewUiCommonA2">
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 		<KeyboardMouse Key="space" Method="downonce"/>
 		<KeyboardMouse Key="space" Method="release"/>
 	</>	
@@ -3044,9 +3076,9 @@
 		<KeyboardMouse Key="t" Method="release"/>
 	</>
 	<Input Name="CloseAllPress2">
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="press"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="press"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 		<KeyboardMouse Key="escape" Method="downonce"/>
 		<KeyboardMouse Key="escape" Method="press"/>
 		<KeyboardMouse Key="escape" Method="release"/>
@@ -3471,8 +3503,8 @@
 		<KeyboardMouse Key="v" Method="release"/>
 	</>
 	<Input Name="HudCancelDetectMode">
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 	</>
 
 	<Input Name="HudReserveSlotPress">
@@ -3656,9 +3688,7 @@
 <InputGroup Name="MainMenuShortCut" LayerName="UIHud_3">
 	<Input Name="MainMenuShortCut">
 		<KeyboardMouse Name="OverrideKey" Key="escape" Method="downonce"/>
-		<KeyboardMouse Name="OverrideKey" Key="escape" Method="release"/>
 		<GamePad Name="OverridePadKey" Key="start" Method="downonce"/>
-		<GamePad Name="OverridePadKey" Key="start" Method="release"/>
 	</>
 </InputGroup>
 
@@ -3757,17 +3787,17 @@
 
 <InputGroup Name="GameOverPanel" LayerName="UIPopUp3" BlockLowLayer="True">
 	<Input Name="Retry2">
-		<GamePad Key="buttonA" Method="press"/>
-		<GamePad Key="buttonA" Method="release"/>
-		<GamePad Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="press"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
 		<KeyboardMouse Key="a" Method="press"/>
 		<KeyboardMouse Key="a" Method="release"/>
 		<KeyboardMouse Key="a" Method="downonce"/>
 	</>
 	<Input Name="Retry3">
-		<GamePad Key="buttonB" Method="press"/>
-		<GamePad Key="buttonB" Method="release"/>
-		<GamePad Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="press"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
 		<KeyboardMouse Key="w" Method="press"/>
 		<KeyboardMouse Key="w" Method="release"/>
 		<KeyboardMouse Key="w" Method="downonce"/>
@@ -3788,23 +3818,13 @@
 		<KeyboardMouse Key="u" Method="release"/>
 		<KeyboardMouse Key="u" Method="downonce"/>
 	</>
-	<Input Name="GameOverMoveItemAxis">
-		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
-		<GamePad Key="padU" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
-		<GamePad Key="padD" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
-		<GamePad Key="padR" Method="press" AnalogScaleX="1.000000" AnalogScaleY="0.000000" Time="0.5"/>
-		<GamePad Key="padL" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
-		<GamePad Key="padU" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
-		<GamePad Key="padD" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
-		<KeyboardMouse Key="s" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
-		<KeyboardMouse Key="f" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
-		<KeyboardMouse Key="d" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
-		<KeyboardMouse Key="e" Method="downonce" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
-		<KeyboardMouse Key="s" Method="press" AnalogScaleX="-1.000000" AnalogScaleY="0.000000" Time="0.5"/>
-		<KeyboardMouse Key="f" Method="press" AnalogScaleX="1.000000" AnalogScaleY="0.000000" Time="0.5"/>
-		<KeyboardMouse Key="d" Method="press" AnalogScaleX="0.000000" AnalogScaleY="-1.000000" Time="0.5"/>
-		<KeyboardMouse Key="e" Method="press" AnalogScaleX="0.000000" AnalogScaleY="1.000000" Time="0.5"/>
+	<Input Name="RetryDecreaseDifficulty">
+		<GamePad Key="padD" Method="press"/>
+		<GamePad Key="padD" Method="release"/>
+		<GamePad Key="padD" Method="downonce"/>
+		<KeyboardMouse Key="t" Method="press"/>
+		<KeyboardMouse Key="t" Method="release"/>
+		<KeyboardMouse Key="t" Method="downonce"/>
 	</>
 </InputGroup>
 
@@ -3915,16 +3935,16 @@
 		<KeyboardMouse Key="w" Method="release"/>
 	</>
 	<Input Name="UiCommonA2" Consume="True">
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 		<KeyboardMouse Key="a" Method="downonce"/>
 		<KeyboardMouse Key="a" Method="release"/>
 	</>
 	<Input Name="UiCommonB2" Consume="True">
 		<KeyboardMouse Key="escape" Method="downonce"/>
 		<KeyboardMouse Key="escape" Method="release"/>
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 	</>
 	<Input Name="UiCommonRB2">
 		<KeyboardMouse Key="v" Method="downonce"/>
@@ -3946,8 +3966,8 @@
 		<KeyboardMouse Key="w" Method="release"/>
 	</>
 	<Input Name="QuickSlotTabbarRight2">
-		<GamePad Key="buttonRB" Method="downonce"/>
-		<GamePad Key="buttonRB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonRB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonRB" Method="release"/>
 		<KeyboardMouse Key="r" Method="downonce"/>
 		<KeyboardMouse Key="r" Method="release"/>
 	</>
@@ -5611,7 +5631,7 @@
 <InputGroup Name="InstallSelectPanel" LayerName="UIMainMenu" BlockLowLayer="True">
 	<Input Name="HousingModeChange">
 		<GamePad Key="start" Method="downonce"/>
-		<KeyboardMouse Key="w" Method="downonce"/>
+		<KeyboardMouse Key="x" Method="downonce"/>
 	</>
 	<Input Name="MoveItemAxis7">
 		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
@@ -5785,15 +5805,15 @@
 	<Input Name="VHousing_Apply_UI">
 		<Mouse Key="mouseL" Method="downonce"/>
 		<Mouse Key="mouseL" Method="release"/>
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 	</Input>
 
 	<Input Name="VHousing_Cancel_UI">
 		<Keyboard Key="escape" Method="downonce"/>
 		<Keyboard Key="escape" Method="release"/>
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 	</Input>
 
 	<Input Name="VHousing_Delete_UI">
@@ -5851,8 +5871,8 @@
 	<Input Name="HousingDemolishCancel">
 		<Keyboard Key="escape" Method="downonce"/>
 		<Keyboard Key="escape" Method="release"/>
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 	</>
 	
 	<Input Name="VHousing_Legacy_ObjectRotate_UI">
@@ -5905,15 +5925,15 @@
 		<Keyboard Key="space" Method="release"/>
 		<Mouse Key="mouseL" Method="downonce"/>
 		<Mouse Key="mouseL" Method="release"/>
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 	</Input>
 
 	<Input Name="VHousing_Legacy_Cancel_UI">
 		<Keyboard Key="escape" Method="downonce"/>
 		<Keyboard Key="escape" Method="release"/>
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 	</Input>	
 
 	<Input Name="VHousing_Demolish_Group_UI">
@@ -5926,8 +5946,8 @@
 	<Input Name="VHousing_Demolish_Delete_UI">
 		<Mouse Key="mouseL" Method="downonce"/>
 		<Mouse Key="mouseL" Method="release"/>
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 	</Input>	
 		
 	<Input Name="VHousing_GizmoMove_UI">
@@ -5950,7 +5970,14 @@
 		<Keyboard Key="insert" Method="release"/>
 		<GamePad Key="buttonLB" Method="downonce"/>
 		<GamePad Key="buttonLB" Method="release"/>
-	</Input>	
+    </Input>
+
+	<Input Name="VHousing_RoomCeiling_UI">
+		<Keyboard Key="c" Method="downonce"/>
+		<Keyboard Key="c" Method="release"/>
+		<GamePad Key="buttonX" Method="downonce"/>
+		<GamePad Key="buttonX" Method="release"/>
+	</Input>
 </InputGroup>
 
 <InputGroup Name="InstallModePanel" LayerName="UIHud_4">
@@ -6108,14 +6135,14 @@
 		<KeyboardMouse Key="r" Method="release"/>
 	</>
 	<Input Name="UseItem6">
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 		<KeyboardMouse Key="a" Method="downonce"/>
 		<KeyboardMouse Key="a" Method="release"/>
 	</>
 	<Input Name="UiSelect4">
-		<GamePad Key="buttonA" Method="downonce"/>
-		<GamePad Key="buttonA" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
 		<KeyboardMouse Key="a" Method="downonce"/>
 		<KeyboardMouse Key="a" Method="release"/>
 	</>
@@ -6326,8 +6353,8 @@
 		<KeyboardMouse Key="q" Method="release"/>
 	</>
 	<Input Name="CardMiniGameButtonB2">
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 		<KeyboardMouse Key="escape" Method="downonce"/>
 		<KeyboardMouse Key="escape" Method="release"/>
 	</>
@@ -6455,8 +6482,8 @@
 		<KeyboardMouse Key="d" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="-1.000000"/>
 	</>
 	<Input Name="PushInventory2">
-		<GamePad Key="buttonB" Method="downonce"/>
-		<GamePad Key="buttonB" Method="release"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
 		<KeyboardMouse Key="escape" Method="downonce"/>
 		<KeyboardMouse Key="escape" Method="release"/>
 	</>

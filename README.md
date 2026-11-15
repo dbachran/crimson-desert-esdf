@@ -1,4 +1,4 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.5 for Game Version 2.04.08)
+# Crimson Desert — ESDF Keybinding Mod (v0.5 for Game Version 2.05.00)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
@@ -6,7 +6,10 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 
 ## Changelog
 
-### v0.5
+### v0.5 (Game Version 2.05.00)
+* **Updated for Game Version `2.05.00`:**
+  * Merged all `2.05.00` `<SubGroupForPad>` additions (`Key_ButtonA_SubGroup_Cd`, `Key_ButtonB_SubGroup_Cd`, `Key_ButtonA_SubGroup_Common`, `Key_ButtonB_SubGroup_Common`) and `Name="OverridePadKey"` attributes on `<GamePad>` elements across `ui/inputmap.xml` and `ui/inputmap_common.xml` (`Retry2`, `Retry3`, `UiCommonA2`, `QuickSlotTabbarRight2`, `UseItem6`, `UiSelect4`, etc.).
+  * Integrated `2.05.00` vanilla updates: `<Input Name="RetryDecreaseDifficulty">` (`Key="t"`, replacing `GameOverMoveItemAxis` in `GameOverPanel`), `<Input Name="HousingModeChange">` (`Key="x"` in `InstallSelectPanel`, no longer conflicting with `F`), `<Input Name="VHousing_RoomCeiling_UI">` (`Key="c"` in `InstallSelectPanelNoBlockLayer`), and removal of `Key_Climb_End` from `Cancel`.
 * **Added QWERTZ `Y + C` support alongside `Z + C` for category / tab switching and UI actions:**
   * On German (QWERTZ) keyboards, the physical bottom-left key next to `X` and `C` is `Y` (which Crimson Desert's HUD also displays as `Y` + `C` for category switching, e.g., in Cooking / Store / Menu tabbars via `MenuAndStoreTabbar`, `UIMenuPanel`, `UiInputGroup`, etc.), whereas the input map only listened for `Key="z"`.
   * Added `<KeyboardMouse Key="y" .../>` alongside `<KeyboardMouse Key="z" .../>` across all 30 category/tab/menu/minigame `<Input>` blocks in `ui/inputmap_common.xml` (59 entries, including `SubMenuMoveLeft8`, `SubMenuMoveLeft2`, `SubMenuMoveLeft6/7`, `UiMenuMovePrev*`, `MenuMoveLeft*`, `HousingCategoryPrev`, `EnchantChangePrevInventory`, `TradeManagementMovePrevInventory`, `OperationFilterTabbarLeft`, `SelectIngredient`, `PhotoModeSelectPrev`, `QuickSlotLeft2`, `InstallActorRotate*`, `CursorModeOffKeyList`, etc.) as well as `Key_LeftStick` and `LeftStickDownOnce` in `ui/inputmap.xml` (2 entries), so **both `Y + C` and `Z + C`** work seamlessly.
@@ -51,7 +54,7 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 
 ## Detailed Changes by File
 
-### 1. `ui/inputmap.xml` (112 modified lines)
+### 1. `ui/inputmap.xml` (116 modified lines)
 
 #### In-Game Key Customization Whitelist (`<AllowCustomizeInputKey>`)
 * Replaced `e` and `f` with `w` and `a` in the customizable key list (`q w r t y u i o p ...` and `a g h j k l ...`), locking `E, S, D, F` as dedicated movement keys while allowing `W` and `A` to be rebound in the in-game settings menu.
@@ -74,7 +77,7 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 * **Wall Hide / Cover (`Key_WallHide`):** `E` → `A`
 * **Super Jump (`Key_SuperJump`) & Remote Catch Swing (`Key_RemoteCatchSwing_KeyBoard`):** `R` → `Q`
 * **Ranged Aim / Climb Hold (`SubAttack` SubGroup: `Key_SubAttack*`, `Key_Climb_Hold*`, `Key_ATAG_Aim*`, `Key_JustGuard_SubAttack`):** Kept on `Q`
-* **Cancel / Dismount / Climb Drop (`Cancel` SubGroup: `Key_Cancel*`, `Key_Climb_End`, `Key_Mabongpa_Cancel`, `Key_BlackWolf_Cancel`, `Key_Interaction*`, `Key_RideOnOff`):** Kept on `R` to prevent collision with `SubAttack` (`Q`) in the `Action` conflict check group and during climbing.
+* **Cancel / Dismount (`Cancel` SubGroup: `Key_Cancel*`, `Key_Mabongpa_Cancel`, `Key_BlackWolf_Cancel`, `Key_Interaction*`, `Key_RideOnOff`):** Kept on `R` to prevent collision with `SubAttack` (`Q`) in the `Action` conflict check group.
 
 #### Housing & Minigame Controls (`VHousing` & `CharacterAction`)
 * **Rotate Object Left / Right (`VHousing_Rotate_Left_Released`, `VHousing_Rotate_Right_Released`, `RemoteCatch_Housing_ControlRotation_UI/Left/Right`):** `Q / E` → `W / R`
@@ -88,7 +91,7 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 
 ---
 
-### 2. `ui/inputmap_common.xml` (1,004 modified lines)
+### 2. `ui/inputmap_common.xml` (1,043 modified lines)
 
 #### World Interactions & HUD (`KeyGuidePanel` & `QuickSlot`)
 * **Interaction 1 (`InteractionX` — Talk, Pick Up, Use):** `E` → `A`
@@ -121,7 +124,7 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 * **Item Usage & Secondary Menu Actions (`F` → `A` or `W`):**
   * `UseItem`, `UseItem2`, `UseItem5`, `UseItem6`, `UseItemSocket`: `F` → `A`
   * In menus where `W/R` is used for tab/scroll/zoom (`UIMenuPanel`, `UIModalMessage`, `HorseStablePanel`, `OperationManagementPanel`, `DyeViewInput`, `ItemEnchantPanel`, `InstallSelectPanelNoBlockLayer`, `CraftTransferPanel`, `CookingPanel`, `WorldmapFixTooltipPopUp`): `F` → `A` (no conflict with primary confirm, which uses `Space`)
-  * In all other menus without `W/R` pairs (`InstallModeInput`, `InstallModePanel`, `InstallSelectPanel`, `UITitleView`, `UIMenuSubSettingPanel`, `WareHousePanel`, `MercenaryManageMentPanel`, `FactionResearchPanel`, `CharacterListPanel`, `WorldmapFilterGroupPopUp`): `F` → `W`
+  * In all other menus without `W/R` pairs (`InstallModeInput`, `InstallModePanel`, `UITitleView`, `UIMenuSubSettingPanel`, `WareHousePanel`, `MercenaryManageMentPanel`, `FactionResearchPanel`, `CharacterListPanel`, `WorldmapFilterGroupPopUp`): `F` → `W`
 * **Tertiary / Special Menu Actions (`R` → `Q`):**
   * World Map actions (`WorldMapPinMarking*`, `WorldMapGoToPlayer`, `WorldMapFixTooltip`, `WorldMapTeleport`, `FixObserveNodeTooltip`, `FixTooltipTeleport`)
   * Inventory, Crafting & Store actions (`RegistItem*`, `LookItem*`, `InventoryChangeCompare`, `OpenCraftModal`, `EnchantStart*`, `Manufacture4`, `ShowItemDetail`, `StoreChangeCamera`, `NpcStore*WorldMapTradeFilter`, `TradeManagementMoveItemAll`, `TradeManagementSetWorldMapFilter`)
