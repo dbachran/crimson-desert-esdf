@@ -3388,8 +3388,22 @@
 	<Input Name="ModalItemDetailToggle">
 		<GamePad Key="buttonY" Method="downonce"/>
 		<GamePad Key="buttonY" Method="release"/>
+		<KeyboardMouse Key="r" Method="downonce"/>
+		<KeyboardMouse Key="r" Method="release"/>
+	</>
+	<Input Name="ModalShowItemInspect">
+		<GamePad Key="buttonX" Method="downonce"/>
 		<KeyboardMouse Key="f" Method="downonce"/>
+	</>
+	<Input Name="ModalShowItemInspectRelease">
+		<GamePad Key="buttonX" Method="release"/>
 		<KeyboardMouse Key="f" Method="release"/>
+	</>
+	<Input Name="ModalInspectItemMove">
+		<GamePad Key="padR" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
+		<GamePad Key="padL" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="a" Method="downonce" AnalogScaleX="-1.000000" AnalogScaleY="0.000000"/>
+		<KeyboardMouse Key="d" Method="downonce" AnalogScaleX="1.000000" AnalogScaleY="0.000000"/>
 	</>
 	<Input Name="InputTextFocus">
 		<GamePad Key="buttonY" Method="press"/>
@@ -6360,7 +6374,7 @@
 	</>
 </InputGroup>
 
-<InputGroup Name="InspectPanel" LayerName="UIHud_4">
+<InputGroup Name="InspectPanel" LayerName="UIPopUp1">
 	<Input Name="UpDownScroll2" Consume="True">
 		<GamePad Key="leftstick" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>
 		<KeyboardMouse Key="w" Method="analog" AnalogScaleX="0.000000" AnalogScaleY="1.000000"/>

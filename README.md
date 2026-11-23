@@ -1,10 +1,19 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.6 for Game Version 2.05.00)
+# Crimson Desert — ESDF Keybinding Mod (v0.6 for Game Version 2.05.01)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
 ---
 
 ## Changelog
+
+### v0.6 (Game Version 2.05.01)
+* **Updated for Game Version `2.05.01`:**
+  * Merged `2.05.01` underwater swimming bindings in `ui/inputmap.xml`: `Key_SwimUnderWater_MoveUp` (`Space`), `Key_SwimUnderWater_MoveDown` (`Alt` / `MouseX2`), and `Key_SwimUnderWater_Accelerate*` (`LShift`) inside `<SubGroup Name="Jump">`, `<SubGroup Name="Evade">`, and `<SubGroup Name="Run">`.
+  * Updated `UIModalMessage` in `ui/inputmap_common.xml` for `2.05.01` item inspection changes:
+    * `ModalItemDetailToggle` (moved from `F` to `R` in vanilla `2.05.01`): remapped `R` → `Q`
+    * `ModalShowItemInspect` / `ModalShowItemInspectRelease` (newly added on `F` in vanilla `2.05.01`): remapped `F` → `A`
+    * `ModalInspectItemMove` (newly added on `A / D` in vanilla `2.05.01`): remapped `A / D` → `S / F`
+  * Merged `InspectPanel` layer update (`LayerName="UIPopUp1"`).
 
 ### v0.6 (Game Version 2.05.00)
 * **Replaced `Z` directly with `Y` (instead of `Z + Y` dual binding) for QWERTZ category / tab switching:**

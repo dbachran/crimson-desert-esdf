@@ -50,7 +50,7 @@
 	<SubGroup Name="Key_QuickSlot_Mercenary CallVehicle Key_QuickSlot_Equip WeaponInOut Key_QuickSlot_SkillFood Portion"></SubGroup>
 </CustomizationGroup>
 
-<CustomizationGroup Name="UIBasic" UIName="기본(UI 단축키)" CheckType="Action">
+<CustomizationGroup Name="UIBasic" UIName="기본 (UI 단축키)" CheckType="Action">
 	<SubGroup Name="OpenInventory OpenWorldMap OpenSkillTree OpenJournal OpenMainMenu OpenPhotoMode"></SubGroup>
 </CustomizationGroup>
 
@@ -87,6 +87,7 @@
 	<Input Name="Key_Run_Once_AccByInput"/>
 	<Input Name="Key_GuideNPCPlayerAutoMove"/>
 	<Input Name="VehicleAccelerate"/>
+	<Input Name="Key_SwimUnderWater_Accelerate"/>
 </>
 <SubGroup Name="Jump" UIName="점프" UIDesc="점프">
 	<Input Name="Key_Jump"/>
@@ -99,6 +100,7 @@
 	<Input Name="Key_GlideStart"/>
 	<Input Name="Key_GlideEnd"/>
 	<Input Name="VehicleReverse"/>
+	<Input Name="Key_SwimUnderWater_MoveUp"/>
 </>
 <SubGroup Name="Evade" UIName="회피" UIDesc="회피">
 	<Input Name="Key_JustEvade"/>
@@ -111,6 +113,7 @@
 	<Input Name="Key_Struggle"/>
 	<Input Name="VehicleBrake"/>
 	<Input Name="Key_ATAG_Dash"/>
+	<Input Name="Key_SwimUnderWater_MoveDown"/>
 </>
 <SubGroup Name="Crouch" UIName="앉기/슬라이딩(짧게 누르기)" UIDesc="앉기/슬라이딩">
 	<Input Name="Key_Crouch"/>
@@ -335,6 +338,11 @@
 	<ConflictKeyCheckForPad SubGroupList="Jump Evade Skill_16 RideOff"></ConflictKeyCheckForPad>
 	<SubGroupForPad Name="RemoteCatch_Pull RemoteCatch_Push RemoteCatch_Rotation_Right RemoteCatch_Rotation_Left RemoteCatch_Rotation_Up RemoteCatch_Rotation_Down"></SubGroupForPad>
 </CustomizationGroupForPad>
+
+<!-- <CheckTypeForPad Key="SwimUnderWater" UIName="잠수 이동 조작 그룹"></CheckTypeForPad>
+<CustomizationGroupForPad Name="SwimUnderWaterGroup" UIName="잠수 이동 조작" CheckType="SwimUnderWater">
+	<SubGroupForPad Name="SwimUnderWaterMoveUp SwimUnderWaterMoveDown SwimUnderWaterAccelerate"></SubGroupForPad>
+</CustomizationGroupForPad> -->
 
 <CheckTypeForPad Key="QuickSlot" UIName="퀵슬롯 입력 그룹"></CheckTypeForPad>
 <CustomizationGroupForPad Name="UIGroup" UIName="퀵슬롯" CheckType="QuickSlot">
@@ -614,6 +622,18 @@
 	<Input Name="Housing_Demolish_Cancel"/>
 	<Input Name="Key_MiniGame_Press_B"/>
 </>
+
+<!-- <SubGroupForPad Name="SwimUnderWaterMoveUp" UIName="상승" UIDesc="상승">
+	<Input Name="Key_SwimUnderWater_MoveUp"/>
+</>
+<SubGroupForPad Name="SwimUnderWaterMoveDown" UIName="하강" UIDesc="하강">
+	<Input Name="Key_SwimUnderWater_MoveDown"/>
+</>
+<SubGroupForPad Name="SwimUnderWaterAccelerate" UIName="가속" UIDesc="가속">
+	<Input Name="Key_SwimUnderWater_Accelerate"/>
+	<Input Name="Key_SwimUnderWater_Accelerate_Once"/>
+	<Input Name="Key_SwimUnderWater_Accelerate_Press"/>
+</> -->
 
 <InputGroup Name="VHousing" LayerName="VHousing">
 	<Input Name="VHousing_LButtonReleased">
@@ -1786,6 +1806,35 @@
 			<KeyboardMouse Name="OverrideKey" Key="mouseL" Method="downonce"/>
 		</>
 	
+	<Input Name="Key_SwimUnderWater_MoveUp">
+		<GamePad Name="OverridePadKey" Key="buttonX" Method="press"/>
+		<GamePad Name="OverridePadKey" Key="buttonX" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey" Key="space" Method="press"/>
+		<KeyboardMouse Name="OverrideKey" Key="space" Method="downonce"/>
+	</>
+	<Input Name="Key_SwimUnderWater_MoveDown">
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="press"/>
+		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey1" Key="alt" Method="press"/>
+		<KeyboardMouse Name="OverrideKey1" Key="alt" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey2" Key="mouseX2" Method="press"/>
+		<KeyboardMouse Name="OverrideKey2" Key="mouseX2" Method="downonce"/>
+	</>
+	<Input Name="Key_SwimUnderWater_Accelerate">
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="press"/>
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey" Key="lshift" Method="press"/>
+		<KeyboardMouse Name="OverrideKey" Key="lshift" Method="downonce"/>
+	</>
+	<Input Name="Key_SwimUnderWater_Accelerate_Once">
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
+		<KeyboardMouse Name="OverrideKey" Key="lshift" Method="downonce"/>
+	</>
+	<Input Name="Key_SwimUnderWater_Accelerate_Press">
+		<GamePad Name="OverridePadKey" Key="buttonA" Method="press" Time="0.2"/>
+		<KeyboardMouse Name="OverrideKey" Key="lshift" Method="press" Time="0.2"/>
+	</>
+
 	<!-- CharacterMove -->
 	<Input Name="Key_HangOn">
 		<GamePad Key="buttonY" Method="press"/>
