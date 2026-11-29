@@ -1,10 +1,22 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.6 for Game Version 2.05.01)
+# Crimson Desert — ESDF Keybinding Mod (v0.6 for Game Version 2.06.00)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
 ---
 
 ## Changelog
+
+### v0.6 (Game Version 2.06.00)
+* **Updated for Game Version `2.06.00`:**
+  * Merged `2.06.00` updates in `ui/inputmap.xml`:
+    * Added `Key_SwimUnderWater_Accelerate_Once` and `Key_SwimUnderWater_Accelerate_Press` to `<SubGroup Name="Run">`.
+    * Added `VHousing_EditAction_Undo` (`Ctrl+Z`), `VHousing_EditAction_Redo` (`Ctrl+Y`), `VHousing_PaintFillModeChange` (`End`), `Key_Housing_FillPath` (`LShift + LMB`), `Key_Housing_ChangeBrushSize` (`End`), and updated `Key_Housing_DemolishPath` gamepad binding (`padR` → `padL`).
+    * Added `Key_MiniGame_Press_X` and `Key_MiniGame_Release_X`: remapped `E` → `A` (matching `Key_MiniGame_X`).
+  * Merged `2.06.00` updates in `ui/inputmap_common.xml`:
+    * Updated `KeyGuidePanel` layer (`LayerName="UIHud_4"` → `LayerName="UIHud_3"`), added `InteractionDpadDown` press/release bindings (`B`), and added `InspectorModeMove`, `InspectorModeChangeAxis` (`Shift`), and `InteractionInspectorDummy`.
+    * Added `Interaction1..4` in `KeyGuidePanel`: remapped `Interaction1` (`E` → `A`), kept `Interaction2` (`T`), `Interaction3` (`R`, matching `InteractionA` to avoid `SubAttack` on `Q`), and `Interaction4` (`G`).
+    * Added `OperationComplete` and `FixTooltipOperationComplete` (`buttonY`): remapped `R` → `Q`.
+    * Added `HousingRegisterObject` (`U`), `VHousing_PaintFillModeChange_UI` (`End`), `HousingDemolishPath_RBPressed`, updated `HousingDemolishPath` (`padR` → `padL`), and added `Debug_Space` / `Debug_RightTriggerDown`.
 
 ### v0.6 (Game Version 2.05.01)
 * **Updated for Game Version `2.05.01`:**

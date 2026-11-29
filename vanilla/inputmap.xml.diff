@@ -1,5 +1,5 @@
---- inputmap.xml	2026-11-23 16:23:48.228433069 +0100
-+++ ../ui/inputmap.xml	2026-11-23 16:25:06.584837555 +0100
+--- inputmap.xml	2026-11-29 18:55:35.163329128 +0100
++++ ../ui/inputmap.xml	2026-11-29 18:56:03.598670734 +0100
 @@ -16,8 +16,8 @@
  	<KeyboardMouse Key="num* num/ num- num+ num."/>
  	<KeyboardMouse Key="insert home pageup delete end pagedown"/>
@@ -11,7 +11,7 @@
  	<KeyboardMouse Key="z x c v b n m , . /"/>
  	<KeyboardMouse Key="left up right down"/>
  	<KeyboardMouse Key="escape tab caps lshift ctrl alt space rctrl rshift enter"/>
-@@ -182,13 +182,13 @@
+@@ -184,13 +184,13 @@
  	<Input Name="RemoteCatch_ControlPosition_Push"/>
  </>
  <SubGroup Name="FistAttack" UIName="주먹/발차기" UIDesc="주먹/발차기">
@@ -32,7 +32,7 @@
  
  	<Input Name="Key_BlackWolf_Seal"/>
  </>
-@@ -784,12 +784,12 @@
+@@ -786,12 +786,12 @@
  	<Input Name="VHousing_Rotate_Left_Released">
  		<Mouse Key="mouseX1" Method="release"/>
  		<GamePad Key="buttonLB" Method="release"/>
@@ -47,7 +47,7 @@
  	</>
  	<Input Name="VHousing_Selected_Cancel_Released">
  		<GamePad Name="OverridePadKey" Key="buttonB" Method="release"/>
-@@ -797,7 +797,7 @@
+@@ -799,7 +799,7 @@
  	</>
  	<Input Name="VHousing_Selected_Delete_Released">
  		<GamePad Key="buttonY" Method="release"/>
@@ -56,7 +56,7 @@
  	</>
  	<Input Name="VHousing_Selected_Place_Pressed">
  		<Mouse Key="mouseL" Method="press"/>
-@@ -823,8 +823,8 @@
+@@ -840,8 +840,8 @@
  </>
  <InputGroup Name="CameraMove" LayerName="Camera">
  	<Input Name="CameraMoveA">
@@ -67,7 +67,7 @@
  	</>
  	<Input Name="CameraMoveAltDown">
  		<KeyboardMouse Key="alt" Method="press"/>
-@@ -835,16 +835,16 @@
+@@ -852,16 +852,16 @@
  		<KeyboardMouse Key="ctrl" Method="downonce"/>
  	</>
  	<Input Name="CameraMoveD">
@@ -88,7 +88,7 @@
  	</>
  	<Input Name="CameraMoveLeft">
  		<KeyboardMouse Key="left" Method="press"/>
-@@ -854,8 +854,8 @@
+@@ -871,8 +871,8 @@
  		<GamePad Key="leftstick" Method="analog"/>
  	</>
  	<Input Name="CameraMoveQ">
@@ -99,7 +99,7 @@
  	</>
  	<Input Name="CameraMoveRight">
  		<KeyboardMouse Key="right" Method="press"/>
-@@ -866,8 +866,8 @@
+@@ -883,8 +883,8 @@
  		<KeyboardMouse Key="mouseDelta" Method="analog" AnalogScaleX="1.000000" AnalogScaleY="-1.000000"/>
  	</>
  	<Input Name="CameraMoveS">
@@ -110,7 +110,7 @@
  	</>
  	<Input Name="CameraMoveShiftDown">
  		<KeyboardMouse Key="shift" Method="press"/>
-@@ -878,8 +878,8 @@
+@@ -895,8 +895,8 @@
  		<KeyboardMouse Key="up" Method="downonce"/>
  	</>
  	<Input Name="CameraMoveW">
@@ -121,7 +121,7 @@
  	</>
  	<Input Name="LeftBumperDown">
  		<GamePad Key="buttonLB" Method="press"/>
-@@ -919,16 +919,16 @@
+@@ -936,16 +936,16 @@
  		<GamePad Key="leftstick" Method="analog"/>
  	</>
  	<Input Name="Camera_Housing_MoveAnalogUp">
@@ -142,7 +142,7 @@
  	</>
  	<Input Name="Camera_Housing_MouseLeft">
  		<Mouse Key="mouseL" Method="press"/>
-@@ -1000,7 +1000,7 @@
+@@ -1017,7 +1017,7 @@
  	</>
  	<Input Name="Key_MiniGame_A">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
@@ -151,12 +151,22 @@
  	</>
  	<Input Name="Key_MiniGame_B">
  		<GamePad Name="OverridePadKey" Key="buttonB" Method="downonce"/>
-@@ -1012,20 +1012,20 @@
+@@ -1029,28 +1029,28 @@
  	</>
  	<Input Name="Key_MiniGame_X">
  		<GamePad Key="buttonX" Method="downonce"/>
 -		<KeyboardMouse Key="e" Method="downonce"/>
 +		<KeyboardMouse Key="a" Method="downonce"/>
+ 	</>
+ 	<Input Name="Key_MiniGame_Press_X">
+ 		<GamePad Key="buttonX" Method="press"/>
+-		<KeyboardMouse Key="e" Method="press"/>
++		<KeyboardMouse Key="a" Method="press"/>
+ 	</>
+ 	<Input Name="Key_MiniGame_Release_X">
+ 		<GamePad Key="buttonX" Method="release"/>
+-		<KeyboardMouse Key="e" Method="release"/>
++		<KeyboardMouse Key="a" Method="release"/>
  	</>
  	<Input Name="Key_MiniGame_Y">
  		<GamePad Key="buttonY" Method="downonce"/>
@@ -176,7 +186,7 @@
  	</>
  	<Input Name="Key_Housing_Confirm">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="release"/>
-@@ -1038,7 +1038,7 @@
+@@ -1063,7 +1063,7 @@
  	</>
  	<Input Name="Key_Housing_OpenMenu">
  		<GamePad Key="buttonX" Method="release"/>
@@ -185,7 +195,7 @@
  		<KeyboardMouse Key="mouseM" Method="release"/>
  	</>
  	<Input Name="Key_Housing_ChangeHouse">
-@@ -1054,8 +1054,8 @@
+@@ -1079,8 +1079,8 @@
  	<Input Name="Key_Housing_SwitchHousingRoom">
  		<GamePad Key="buttonRB" Method="downonce"/>
  		<GamePad Key="buttonLB" Method="downonce"/>
@@ -196,7 +206,7 @@
  	</>
  	<Input Name="Key_Housing_PlacePath">
  		<GamePad Name="OverridePadKey" Key="buttonA" Method="downonce"/>
-@@ -1131,12 +1131,12 @@
+@@ -1166,12 +1166,12 @@
  	<Input Name="Key_PadLeftRight">
  		<GamePad Key="padL" Method="downonce"/>
  		<GamePad Key="padR" Method="downonce"/>
@@ -212,7 +222,7 @@
  	</>
  	<Input Name="Key_PadLeft_Press">
  		<GamePad Key="padL" Method="press"/>
-@@ -1144,19 +1144,19 @@
+@@ -1179,19 +1179,19 @@
  	</>
  	<Input Name="Key_PadRight">
  		<GamePad Key="padR" Method="downonce"/>
@@ -236,7 +246,7 @@
  	</>
  	<Input Name="Key_RightStick">
  		<GamePad Key="buttonRS" Method="downonce"/>
-@@ -1223,7 +1223,7 @@
+@@ -1258,7 +1258,7 @@
  	</>
  	<Input Name="Key_WallHide">
  		<GamePad Key="buttonY" Method="downonce"/>
@@ -245,7 +255,7 @@
  	</>
  	<Input Name="Key_Struggle">
  		<GamePad Key="buttonX" Method="downonce"/>
-@@ -1244,22 +1244,22 @@
+@@ -1279,22 +1279,22 @@
  	<Input Name="Key_DialTurnL">
  		<GamePad Key="padL" Method="press"/>
  		<GamePad Key="padL" Method="downonce"/>
@@ -274,7 +284,7 @@
  	</>
  
  	<Input Name="Key_Previous_Selection">
-@@ -1277,11 +1277,11 @@
+@@ -1312,11 +1312,11 @@
  	</>
  	<Input Name="Key_TurnPageForward">
  		<GamePad Key="padL" Method="release" ReleaseTime="0.2"/>
@@ -288,7 +298,7 @@
  	</>
  
  	<Input Name="Key_RemoteCatchStart0">
-@@ -1293,7 +1293,7 @@
+@@ -1328,7 +1328,7 @@
  
  	<Input Name="LeftStickDownOnce">
  		<GamePad Key="buttonLS" Method="downonce"/>
@@ -297,7 +307,7 @@
  	</>
  	<Input Name="RightStickDownOnce">
  		<GamePad Key="buttonRS" Method="downonce"/>
-@@ -1347,27 +1347,27 @@
+@@ -1382,27 +1382,27 @@
  		<Input Name="Key_Skill_4">
  			<GamePad Name="OverridePadKey" Key="buttonY buttonB" Method="press"/>
  			<GamePad Name="OverridePadKey" Key="buttonY buttonB" Method="downonce"/>
@@ -333,7 +343,7 @@
  		</>
  	<!-- 회피베기 -->
  		<Input Name="Key_Skill_6">
-@@ -1517,39 +1517,39 @@
+@@ -1552,39 +1552,39 @@
  			<KeyboardMouse Name="OverrideKey" Key="z" Method="press"/>
  		</>
  	<!-- 맨손 공격/발차기 -->
@@ -383,7 +393,7 @@
  		</>
  	<!-- 지정타 -->
  		<Input Name="Key_Skill_16_Start" KeepTriggered="0.3">
-@@ -1756,7 +1756,7 @@
+@@ -1791,7 +1791,7 @@
  	<!-- 봉인술 -->
  		<Input Name="Key_BlackWolf_Seal">
  			<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
@@ -392,7 +402,7 @@
  		</>
  	<!-- 취소하기 -->
  		<Input Name="Key_BlackWolf_Cancel" KeepTriggered="0.1" ConsumeOnUse="True">
-@@ -1839,31 +1839,31 @@
+@@ -1874,31 +1874,31 @@
  	<Input Name="Key_HangOn">
  		<GamePad Key="buttonY" Method="press"/>
  		<GamePad Key="buttonY" Method="downonce"/>
@@ -438,7 +448,7 @@
  	</>
  	<Input Name="PickMoveTarget">
  		<KeyboardMouse Key="mouseL" Method="release"/>
-@@ -1915,8 +1915,8 @@
+@@ -1950,8 +1950,8 @@
  	<Input Name="Key_SuperJump">
  		<GamePad Key="padD" Method="press"/>
  		<GamePad Key="padD" Method="downonce"/>
@@ -449,7 +459,7 @@
  	</>
  
  	<!-- 달리기 / 전력질주 -->
-@@ -2027,7 +2027,7 @@
+@@ -2062,7 +2062,7 @@
  	</>
  
  	<Input Name="Key_RemoteCatchSwing_KeyBoard">
@@ -458,7 +468,7 @@
  	</>	
  	<Input Name="Key_RemoteCatchTreePulling">
  		<KeyboardMouse Key="mouseWheel" Method="analog"/>
-@@ -2058,26 +2058,26 @@
+@@ -2093,26 +2093,26 @@
  	<Input Name="RemoteCatchDPadUpPress"> <!-- 삭제예정 -->
  		<GamePad Key="padU" Method="press"/>
  		<GamePad Key="padU" Method="downonce"/>
@@ -493,7 +503,7 @@
  	</>
  	<Input Name="RemoteCatchDPadUp"> <!-- 삭제예정 -->
  		<GamePad Key="padU" Method="release"/>
-@@ -2143,8 +2143,8 @@
+@@ -2178,8 +2178,8 @@
  	<Input Name="RemoteCatch_Housing_ControlRotation_UI">
  		<GamePad Key="buttonLB" Method="downonce"/>
  		<GamePad Key="buttonRB" Method="downonce"/>
@@ -504,7 +514,7 @@
  		<KeyboardMouse Key="mouseX1" Method="downonce"/>
  		<KeyboardMouse Key="mouseX2" Method="downonce"/>
  		<!-- <KeyboardMouse Key="mouseWheel" Method="analog"/> -->
-@@ -2161,22 +2161,22 @@
+@@ -2196,22 +2196,22 @@
  		<GamePad Key="padU" Method="downonce"/>
  		<GamePad Key="padD" Method="press"/>
  		<GamePad Key="padD" Method="downonce"/>
@@ -534,7 +544,7 @@
  		<KeyboardMouse Key="mouseMove mouseL" Method="analog press"/>
  	</>
  	<Input Name="RemoteCatch_Housing_ControlRotateCamera_UI">
-@@ -2191,12 +2191,12 @@
+@@ -2226,12 +2226,12 @@
  	</>
  	<Input Name="RemoteCatch_Housing_ControlRotation_Left">
  		<GamePad Key="buttonLB" Method="downonce"/>
@@ -549,7 +559,7 @@
  		<KeyboardMouse Key="mouseX2" Method="downonce"/>
  	</>
  	<Input Name="Housing_ControlCamera_Zoom_UI">
-@@ -2213,19 +2213,19 @@
+@@ -2248,19 +2248,19 @@
  	</>
  	<!-- <Input Name="Key_Housing_Detail_Left"> -->
  		<!-- <GamePad Key="padL" Method="press"/> -->
@@ -573,7 +583,7 @@
  	<!-- </> -->
  
  	<Input Name="Key_Housing_Pick">
-@@ -2292,19 +2292,19 @@
+@@ -2327,19 +2327,19 @@
  
  	<Input Name="SubInteraction_PadLeft">
  		<GamePad Key="padL" Method="downonce"/>

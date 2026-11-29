@@ -88,6 +88,8 @@
 	<Input Name="Key_GuideNPCPlayerAutoMove"/>
 	<Input Name="VehicleAccelerate"/>
 	<Input Name="Key_SwimUnderWater_Accelerate"/>
+	<Input Name="Key_SwimUnderWater_Accelerate_Once"/>
+	<Input Name="Key_SwimUnderWater_Accelerate_Press"/>
 </>
 <SubGroup Name="Jump" UIName="점프" UIDesc="점프">
 	<Input Name="Key_Jump"/>
@@ -820,6 +822,21 @@
 		<Keyboard Key="insert" Method="release"/>
 		<GamePad Key="buttonLB" Method="release"/>
 	</>
+	<Input Name="VHousing_EditAction_Undo">
+		<Keyboard Key="ctrl z" Method="press"/>
+		<!--<KeyboardMouse Key="ctrl +" Method="press"/>-->
+		<!--<GamePad Key="buttonLB" Method="release"/>-->
+	</>
+	<Input Name="VHousing_EditAction_Redo">
+		<Keyboard Key="ctrl y" Method="press"/>
+		<!--<KeyboardMouse Key="ctrl +" Method="press"/>-->
+		<!--<GamePad Key="buttonLB" Method="release"/>-->
+	</>
+	<Input Name="VHousing_PaintFillModeChange">
+		<Keyboard Key="end" Method="release"/>
+		<GamePad Key="buttonRB padL" Method="release"/>
+	</Input>
+
 </>
 <InputGroup Name="CameraMove" LayerName="Camera">
 	<Input Name="CameraMoveA">
@@ -1014,6 +1031,14 @@
 		<GamePad Key="buttonX" Method="downonce"/>
 		<KeyboardMouse Key="e" Method="downonce"/>
 	</>
+	<Input Name="Key_MiniGame_Press_X">
+		<GamePad Key="buttonX" Method="press"/>
+		<KeyboardMouse Key="e" Method="press"/>
+	</>
+	<Input Name="Key_MiniGame_Release_X">
+		<GamePad Key="buttonX" Method="release"/>
+		<KeyboardMouse Key="e" Method="release"/>
+	</>
 	<Input Name="Key_MiniGame_Y">
 		<GamePad Key="buttonY" Method="downonce"/>
 		<KeyboardMouse Key="r" Method="downonce"/>
@@ -1071,8 +1096,18 @@
 	
 	<Input Name="Key_Housing_DemolishPath">
 		<Keyboard Key="k" Method="downonce"/>
-		<GamePad Key="padR" Method="downonce"/>
+		<GamePad Key="padL" Method="downonce"/>
+	</>
+
+	<Input Name="Key_Housing_FillPath">
+		<KeyboardMouse Key="lshift mouseL" Method="press"/>
+		<GamePad Key="buttonLB buttonA" Method="press"/>
 	</>	
+
+	<Input Name="Key_Housing_ChangeBrushSize">
+		<Keyboard Key="end" Method="release"/>
+		<GamePad Key="buttonRB padL" Method="release"/>
+	</Input>
 
 		<Input Name="Key_Guard_Start" EnableBlockTrigger="True">
 			<GamePad Name="OverridePadKey" Key="buttonLB" Method="press"/>
