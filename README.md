@@ -1,10 +1,26 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.6 for Game Version 2.06.00)
+# Crimson Desert — ESDF Keybinding Mod (v0.6 for Game Version 2.07.00)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
 ---
 
 ## Changelog
+
+### v0.6 (Game Version 2.07.00)
+* **Updated for Game Version `2.07.00`:**
+  * Merged `2.07.00` updates in `ui/inputmap.xml`:
+    * Added `<InputGroup Name="IslandHousing">` (`mouseL`, `mouseM`, `1`, `2`, `3`, `tab`, `escape` — no ESDF remapping needed).
+    * Added `VHousing_FillPath_DownOnce` (`buttonX`): remapped `E` → `Q` (avoids conflicts with `E` camera movement, `A` delete, and `W`/`R` rotation in Housing mode).
+    * Removed `Key_Housing_FillPath` (replaced by `VHousing_FillPath_UI` in `inputmap_common.xml`).
+    * Moved underwater swimming inputs (`Key_SwimUnderWater_Accelerate*`, `Key_SwimUnderWater_MoveUp`, `Key_SwimUnderWater_MoveDown`) into `<SubGroupForPad Name="Run">`, `<SubGroupForPad Name="Jump">`, and `<SubGroupForPad Name="Evade">`.
+    * Updated commented-out `SwimUnderWater` subgroup blocks (`UIName`/`UIDesc` `하강` → `잠수/하강`).
+  * Merged `2.07.00` updates in `ui/inputmap_common.xml`:
+    * Added `<IslandHousing/>` layer.
+    * Added `MiniGameInput_APress`, `MiniGameInput_ARelease` to `Key_ButtonA_SubGroup_Common`, `MiniGameInput_BRelease` to `Key_ButtonB_SubGroup_Common`, and `Name="OverridePadKey"` on their `<GamePad>` entries (keeping mod keyboard `A` / `escape` bindings).
+    * Updated `UIHudPanelOpenMenu` layer (`UIHud_3` → `UIHud_2`).
+    * Removed `<InputGroup Name="DialogKnowledgeShortCut">`.
+    * Added `VHousing_FillPath_UI` (`lshift mouseL` / `buttonLB buttonA`, `downonce`).
+* **Restored UTF-8 BOM (`\xef\xbb\xbf`)** on both `ui/inputmap.xml` and `ui/inputmap_common.xml` (was missing in `2.06.00`).
 
 ### v0.6 (Game Version 2.06.00)
 * **Updated for Game Version `2.06.00`:**
