@@ -1,5 +1,5 @@
---- inputmap.xml	2026-12-12 10:40:38.935935935 +0100
-+++ ../ui/inputmap.xml	2026-12-12 10:41:06.734176262 +0100
+--- inputmap.xml	2026-12-20 20:53:19.154984783 +0100
++++ ../ui/inputmap.xml	2026-12-20 20:53:23.830686983 +0100
 @@ -16,8 +16,8 @@
  	<KeyboardMouse Key="num* num/ num- num+ num."/>
  	<KeyboardMouse Key="insert home pageup delete end pagedown"/>
@@ -592,6 +592,15 @@
  	<!-- </> -->
  
  	<Input Name="Key_Housing_Pick">
+@@ -2312,7 +2312,7 @@
+ 
+ 	<Input Name="RemoteCatch_ControlPosition">
+ 		<GamePad Key="rightstick" Method="analog"/>
+-		<KeyboardMouse Key="mouseDelta" Method="analog" AnalogScaleX="1.000000" AnalogScaleY="-1.000000"/>
++		<KeyboardMouse Key="mouseDelta" Method="analog" AnalogScaleX="1.000000" AnalogScaleY="1.000000"/>
+ 	</>
+ 	<!-- 섭리의 힘 당기기 -->
+ 		<Input Name="RemoteCatch_ControlPosition_Pull">
 @@ -2367,19 +2367,19 @@
  
  	<Input Name="SubInteraction_PadLeft">

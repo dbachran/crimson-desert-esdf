@@ -1,10 +1,17 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.6 for Game Version 2.07.00)
+# Crimson Desert — ESDF Keybinding Mod (v0.7 for Game Version 2.07.03)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
 ---
 
 ## Changelog
+
+### v0.7 (Game Version 2.07.03)
+* **Updated for Game Version `2.07.03`:**
+  * Verified no vanilla changes in `ui/inputmap.xml` or `ui/inputmap_common.xml` compared to `2.07.00`.
+* **Inverted Y-axis for Axiom Force object manipulation (`ui/inputmap.xml`):**
+  * Changed `AnalogScaleY` on `<Input Name="RemoteCatch_ControlPosition">` (`mouseDelta`) from `"-1.000000"` to `"1.000000"`, since the game's global Invert Y Axis option does not apply to Axiom Force (`섭리의 힘`) object control.
+  * Left `<GamePad Key="rightstick" Method="analog"/>` unchanged (no `AnalogScaleY` override).
 
 ### v0.6 (Game Version 2.07.00)
 * **Updated for Game Version `2.07.00`:**

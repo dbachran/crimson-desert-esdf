@@ -2312,7 +2312,7 @@
 
 	<Input Name="RemoteCatch_ControlPosition">
 		<GamePad Key="rightstick" Method="analog"/>
-		<KeyboardMouse Key="mouseDelta" Method="analog" AnalogScaleX="1.000000" AnalogScaleY="-1.000000"/>
+		<KeyboardMouse Key="mouseDelta" Method="analog" AnalogScaleX="1.000000" AnalogScaleY="1.000000"/>
 	</>
 	<!-- 섭리의 힘 당기기 -->
 		<Input Name="RemoteCatch_ControlPosition_Pull">

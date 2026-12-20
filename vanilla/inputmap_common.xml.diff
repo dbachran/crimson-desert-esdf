@@ -1,5 +1,5 @@
---- inputmap_common.xml	2026-12-12 10:40:38.934935751 +0100
-+++ ../ui/inputmap_common.xml	2026-12-12 10:41:06.724340560 +0100
+--- inputmap_common.xml	2026-12-20 20:53:19.154984783 +0100
++++ ../ui/inputmap_common.xml	2026-12-20 20:53:19.153837348 +0100
 @@ -385,10 +385,10 @@
  	</>
  	<Input Name="MoveAnalog_ForGameAdvice">
