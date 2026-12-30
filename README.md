@@ -1,10 +1,15 @@
-# Crimson Desert — ESDF Keybinding Mod (v0.7 for Game Version 2.07.03)
+# Crimson Desert — ESDF Keybinding Mod (v0.8 for Game Version 2.07.03)
 
 This package rebinds Crimson Desert's internal keyboard configuration (`ui/inputmap.xml` and `ui/inputmap_common.xml`) from the default **WASD** layout to **ESDF**, shifting surrounding action, interaction, and menu navigation keys ergonomically around the home position.
 
 ---
 
 ## Changelog
+
+### v0.8 (Game Version 2.07.03)
+* **Remapped Axiom Force Kuku Container storage (`Key_BlackWolf_Seal`) from `F` / `W` to `A` (`ui/inputmap.xml`):**
+  * Changed `<Input Name="Key_BlackWolf_Seal">` (`봉인술` — storing storable objects grabbed via Axiom Force into the Kuku container) from `Key="w"` (vanilla `Key="f"`) to **`Key="a"`**.
+  * Decoupled `Key_BlackWolf_Seal` from `<SubGroup Name="FistAttack">` by commenting out `<Input Name="Key_BlackWolf_Seal"/>` and adding an unused `<Input Name="Key_FistAttack_Dummy"/>` placeholder so `<SubGroup Name="FistAttack">` remains valid and non-empty without allowing saved presets (`miscellaneous/inputPresetA.save`, where `FistAttack` is stored as `F`) to overwrite `Key_BlackWolf_Seal` back to `F` (Move Right) at runtime.
 
 ### v0.7 (Game Version 2.07.03)
 * **Updated for Game Version `2.07.03`:**
@@ -91,7 +96,8 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 | **Move Right** | `D` | **`F`** | Character movement, camera, menus, minigames, D-Pad Right |
 | **Primary Interaction / Confirm** | `E` | **`A`** | Talk, pick up, use, wall cover, UI select/equip, minigame/QTE confirm |
 | **Secondary World Interaction (`Interaction2`)** | `R` | **`R`** | Shopkeeper / secondary NPC interaction (`InteractionA`), kept on `R` to avoid conflict with `Q` (`SubAttack` / Force Push) |
-| **Secondary Action (Combat & World)** | `F` | **`W`** | Kick / Fist Attack, Grab combos (`W + LMB/RMB`), Hang On, Black Wolf Seal |
+| **Axiom Force — Store in Kuku Container** | `F` | **`A`** | `Key_BlackWolf_Seal` (`봉인술`), decoupled from `FistAttack` subgroup so saved presets cannot revert it to `F` |
+| **Secondary Action (Combat & World)** | `F` | **`W`** | Kick / Fist Attack, Grab combos (`W + LMB/RMB`), Hang On |
 | **Secondary Action (Menus & Housing)** | `F` | **`A`** / **`W`** | `A` for Use Item (`UseItem*`) and in menus where `W/R` is used for tabs/rotation; `W` elsewhere |
 | **Paired Left / Right Controls** | `Q` / `E` | **`W` / `R`** | Menu sub-tabs, World Map zoom in/out, Housing rotate/room switch, Gimmick LT/RT, Photo Mode FOV |
 | **Category / Tab Switching (QWERTZ)** | `Z` / `C` | **`Y` / `C`** | Replaced `Z` with `Y` so QWERTZ users can use `Y + C` without `Y/Z` dual prompts shifting the UI layout |
@@ -122,7 +128,8 @@ This package rebinds Crimson Desert's internal keyboard configuration (`ui/input
 * **Wrestling / Grab Skills (`Key_Skill_4`, `Key_Skill_4_Start`, `Key_Skill_17`, `Key_Skill_17_Start`):**
   * `F + MouseL` → `W + MouseL`
   * `F + MouseR` → `W + MouseR`
-* **Black Wolf Seal (`Key_BlackWolf_Seal`) & Ledge Hang (`Key_HangOn`):** `F` → `W`
+* **Axiom Force — Store in Kuku Container (`Key_BlackWolf_Seal`):** `F` → `A` *(decoupled from `<SubGroup Name="FistAttack">` via `Key_FistAttack_Dummy` so saved presets cannot revert `A` back to `F`)*
+* **Ledge Hang (`Key_HangOn`):** `F` → `W`
 * **Wall Hide / Cover (`Key_WallHide`):** `E` → `A`
 * **Super Jump (`Key_SuperJump`) & Remote Catch Swing (`Key_RemoteCatchSwing_KeyBoard`):** `R` → `Q`
 * **Ranged Aim / Climb Hold (`SubAttack` SubGroup: `Key_SubAttack*`, `Key_Climb_Hold*`, `Key_ATAG_Aim*`, `Key_JustGuard_SubAttack`):** Kept on `Q`

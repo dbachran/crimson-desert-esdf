@@ -191,8 +191,9 @@
 	<!-- <Input Name="Key_KickAttack"/> -->
 	<!-- <Input Name="Key_FistAttack"/> -->
 	<!-- <Input Name="Key_KickAttack_DownOnce"/> -->
+	<!-- <Input Name="Key_BlackWolf_Seal"/> -->
 
-	<Input Name="Key_BlackWolf_Seal"/>
+	<Input Name="Key_FistAttack_Dummy"/>
 </>
 <SubGroup Name="Skill_10" UIName="스킬: {StaticInfo:Knowledge:Knowledge_Detect}" UIDesc="스킬: {StaticInfo:Knowledge:Knowledge_Detect}">
 	<Input Name="Key_Skill_10"/>
@@ -1626,6 +1627,10 @@
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="release" ReleaseTime="0.2"/>
 			<KeyboardMouse Name="OverrideKey" Key="w" Method="release" ReleaseTime="0.2"/>
 		</>
+		<Input Name="Key_FistAttack_Dummy">
+			<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="w" Method="downonce"/>
+		</>
 	<!-- 지정타 -->
 		<Input Name="Key_Skill_16_Start" KeepTriggered="0.3">
 			<GamePad Name="OverridePadKey" Key="buttonRS" Method="downonce"/>
@@ -1831,7 +1836,7 @@
 	<!-- 봉인술 -->
 		<Input Name="Key_BlackWolf_Seal">
 			<GamePad Name="OverridePadKey" Key="buttonY" Method="downonce"/>
-			<KeyboardMouse Name="OverrideKey" Key="w" Method="downonce"/>
+			<KeyboardMouse Name="OverrideKey" Key="a" Method="downonce"/>
 		</>
 	<!-- 취소하기 -->
 		<Input Name="Key_BlackWolf_Cancel" KeepTriggered="0.1" ConsumeOnUse="True">
